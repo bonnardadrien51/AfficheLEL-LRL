@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:40:07.688Z",
+  "generated_at": "2026-12-03T04:48:25.126Z",
   "events": [
     {
       "uid": "796c6ollqg27obacumai9p4k9p@google.com",
@@ -51,18 +51,6 @@
       "color": "#D99DC1"
     },
     {
-      "uid": "cdhj8or274sjib9k6tgj0b9k6sqjeb9ocgq32b9kc5j32dho64pj0dhi6k@google.com",
-      "title": "Soirée mjc",
-      "start": "2026-12-11T18:30:00.000Z",
-      "end": "2026-12-11T19:30:00.000Z",
-      "location": "",
-      "description": "",
-      "campaign": null,
-      "calendar": "Soirée au chapeau",
-      "icon": "LRLsoiree.svg",
-      "color": "#F062B0"
-    },
-    {
       "uid": "0mlef9pg5vcbu1nj3s6q2ks9on@google.com",
       "title": "Mon atelier gravure Studio chouette",
       "start": "2026-12-12T08:30:00.000Z",
@@ -86,6 +74,18 @@
       "calendar": "Partenaire",
       "icon": "LELpartenaire.svg",
       "color": "#9EB6F1"
+    },
+    {
+      "uid": "6t7k27k8hq6btg2cpa8ssa50ae@google.com",
+      "title": "Atelier créatif de Noël",
+      "start": "2026-12-12T13:00:00.000Z",
+      "end": "2026-12-12T15:00:00.000Z",
+      "location": "",
+      "description": "",
+      "campaign": null,
+      "calendar": "Animation",
+      "icon": "LELanimation.svg",
+      "color": "#F29A63"
     },
     {
       "uid": "2l6f9khrvqc51p1navqo70clcq@google.com",
