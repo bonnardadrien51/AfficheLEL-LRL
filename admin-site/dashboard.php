@@ -77,6 +77,7 @@ h2{font-size:22px;margin:30px 0 12px}
 
 <h2>Outils</h2>
 <div class="grid">
+<a class="card" href="https://leraffutludique.wixsite.com/besancon/_functions/importjeux" target="_blank" rel="noopener"><div class="icon">🎲</div><h3>Mettre à jour les jeux sur Wix</h3><p>Lancer l’import des jeux du Raffut Ludique sur le site Wix.</p></a>
 <a class="card" href="generateur.php"><div class="icon">🖼️</div><h3>Générateur</h3><p>Créer les visuels et affiches à partir des données d'événements.</p></a>
 <a class="card" href="verif-visuels.php"><div class="icon">🔎</div><h3>Vérification des visuels</h3><p>Contrôler les visuels et les éléments nécessaires.</p></a>
 <a class="card" href="vacances.php"><div class="icon">🏖️</div><h3>Absences</h3><p>Gestion des périodes d’absence et vacances.</p></a>
