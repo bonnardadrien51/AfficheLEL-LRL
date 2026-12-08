@@ -212,6 +212,24 @@
         "lieu": "Micropolis - Halle B1 -  3 Boulevard O 25050 Besançon",
         "affichage_lieu": "3"
       }
+    },
+    {
+      "id": "atelier-citronnade",
+      "nom": "Atelier Citronnade",
+      "valeurs": {
+        "titre": "Ateliers créatifs",
+        "sous_titre": "A la citronnade - Besançon",
+        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
+        "logo_fond": "",
+        "fond": "",
+        "tarif": "15€ (ou 10€ avec coupon CAJ)",
+        "inscription": "Réservation obligatoire",
+        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique",
+        "statut": "",
+        "lieu": "La citronnade, rue Ronchaux, Besançon",
+        "affichage_lieu": "3"
+      }
     }
   ]
 }
