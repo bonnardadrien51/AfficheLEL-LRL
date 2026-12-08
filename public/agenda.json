@@ -1,55 +1,6 @@
 {
-  "generated_at": "2026-12-04T05:50:38.774Z",
+  "generated_at": "2026-12-08T16:30:06.432Z",
   "events": [
-    {
-      "uid": "796c6ollqg27obacumai9p4k9p@google.com",
-      "title": "Marché de Noel ",
-      "start": "2026-12-04T09:00:00.000Z",
-      "end": "2026-12-04T15:00:00.000Z",
-      "location": "Résidence DOMITYS, 23 Rue de Chaillot, Besançon, France",
-      "description": "",
-      "campaign": null,
-      "calendar": "Marché / Expo",
-      "icon": "LELmarche.svg",
-      "color": "#D99DC1"
-    },
-    {
-      "uid": "0c754d5a-536b-4192-89a1-4524f6098b5e",
-      "title": "Soirée jeux de société à La Citronnade",
-      "start": "2026-12-04T18:30:00.000Z",
-      "end": "2026-12-04T21:30:00.000Z",
-      "location": "La Citronnade, Rue Ronchaux, Besancon",
-      "description": "{\n  \"titre\": \"Le Raffut Ludique s'invite à la Citronnade\",\n  \"sous_titre\": \"une soirée jeux de société\",\n  \"image\": \"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg\",\n  \"logo\": \"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\",\n  \"logo_fond\": \"#ffffff\",\n  \"fond\": \"\",\n  \"tarif\": \"Au chapeau\",\n  \"inscription\": \"Réservation conseillée\",\n  \"lien_inscription\": \"https://booking.myrezapp.com/fr/online/booking/minisite/10009/le-raffut-ludique\",\n  \"statut\": \"\",\n  \"lieu\": \"Rue Ronchaux, Besançon\",\n  \"affichage_lieu\": \"3\"\n}",
-      "campaign": {
-        "titre": "Le Raffut Ludique s'invite à la Citronnade",
-        "sous_titre": "une soirée jeux de société",
-        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg",
-        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
-        "logo_fond": "#ffffff",
-        "fond": "",
-        "tarif": "Au chapeau",
-        "inscription": "Réservation conseillée",
-        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/10009/le-raffut-ludique",
-        "statut": "",
-        "lieu": "Rue Ronchaux, Besançon",
-        "affichage_lieu": "3"
-      },
-      "calendar": "Soirée au chapeau",
-      "icon": "LRLsoiree.svg",
-      "color": "#F062B0"
-    },
-    {
-      "uid": "1cv7rookclfasrgaf04hbv5okh@google.com",
-      "title": "Marché de Noël - Pirey",
-      "start": "2026-12-05T09:00:00.000Z",
-      "end": "2026-12-05T18:00:00.000Z",
-      "location": "Centre culturel, sportif et de loisirs Saint Exupéry, 17 Rte Saint-Martin, 25480 Pirey, France",
-      "description": "",
-      "campaign": null,
-      "calendar": "Marché / Expo",
-      "icon": "LELmarche.svg",
-      "color": "#D99DC1"
-    },
     {
       "uid": "0mlef9pg5vcbu1nj3s6q2ks9on@google.com",
       "title": "Mon atelier gravure Studio chouette",
@@ -79,10 +30,73 @@
       "uid": "6t7k27k8hq6btg2cpa8ssa50ae@google.com",
       "title": "Atelier créatif de Noël",
       "start": "2026-12-12T13:00:00.000Z",
-      "end": "2026-12-12T15:00:00.000Z",
+      "end": "2026-12-12T15:30:00.000Z",
+      "location": "La Citronnade, 19 Rue Ronchaux, 25000 Besançon, France",
+      "description": "{<br>  \"titre\": \"Ateliers créatifs\",<br>  \"sous_titre\": \"A la citronnade - Besançon\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"15€ (ou 10€ avec coupon CAJ)\",<br>  \"inscription\": \"Réservation obligatoire\",<br>  \"lien_inscription\": \"<a href=\"https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique\">https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique</a>\",<br>  \"statut\": \"\",<br>  \"lieu\": \"La citronnade, rue Ronchaux, Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
+      "campaign": {
+        "titre": "Ateliers créatifs",
+        "sous_titre": "A la citronnade - Besançon",
+        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
+        "logo_fond": "",
+        "fond": "",
+        "tarif": "15€ (ou 10€ avec coupon CAJ)",
+        "inscription": "Réservation obligatoire",
+        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique",
+        "statut": "",
+        "lieu": "La citronnade, rue Ronchaux, Besançon",
+        "affichage_lieu": "3"
+      },
+      "calendar": "Animation",
+      "icon": "LELanimation.svg",
+      "color": "#F29A63"
+    },
+    {
+      "uid": "2n36a9rabuikdifmkd4srqbg0c@google.com",
+      "title": "Démonstration découpe laser xTool",
+      "start": "2026-12-12T15:30:00.000Z",
+      "end": "2026-12-12T16:30:00.000Z",
       "location": "",
-      "description": "",
-      "campaign": null,
+      "description": "{<br>  \"titre\": \"Démonstration découpe laser xTool\",<br>  \"sous_titre\": \"A la citronnade - Besançon\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"15€ (ou 10€ avec coupon CAJ)\",<br>  \"inscription\": \"Réservation sur place et en ligne\",<br>  \"lien_inscription\": \"<a href=\"https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique\">https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique</a>\",<br>  \"statut\": \"\",<br>  \"lieu\": \"La citronnade, rue Ronchaux, Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
+      "campaign": {
+        "titre": "Démonstration découpe laser xTool",
+        "sous_titre": "A la citronnade - Besançon",
+        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
+        "logo_fond": "",
+        "fond": "",
+        "tarif": "15€ (ou 10€ avec coupon CAJ)",
+        "inscription": "Réservation sur place et en ligne",
+        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique",
+        "statut": "",
+        "lieu": "La citronnade, rue Ronchaux, Besançon",
+        "affichage_lieu": "3"
+      },
+      "calendar": "Animation",
+      "icon": "LELanimation.svg",
+      "color": "#F29A63"
+    },
+    {
+      "uid": "104goavemo2t5kdejfvoa522vj@google.com",
+      "title": "Personnalisation sur place avec xTool F2 Ultra UV",
+      "start": "2026-12-15T10:00:00.000Z",
+      "end": "2026-12-15T17:30:00.000Z",
+      "location": "85 Rue de Dole, 25000 Besançon",
+      "description": "{<br>  \"titre\": \"Personnalisation de gravure laser\",<br>  \"sous_titre\": \"avec découpe laser xTool\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"\",<br>  \"inscription\": \"\",<br>  \"lien_inscription\": \"\",<br>  \"statut\": \"\",<br>  \"lieu\": \"85 Rue de Dole, 25000 Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
+      "campaign": {
+        "titre": "Personnalisation de gravure laser",
+        "sous_titre": "avec découpe laser xTool",
+        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
+        "logo_fond": "",
+        "fond": "",
+        "tarif": "",
+        "inscription": "",
+        "lien_inscription": "",
+        "statut": "",
+        "lieu": "85 Rue de Dole, 25000 Besançon",
+        "affichage_lieu": "3"
+      },
       "calendar": "Animation",
       "icon": "LELanimation.svg",
       "color": "#F29A63"
@@ -124,7 +138,18 @@
       "color": "#9EB6F1"
     }
   ],
-  "vacances": [],
+  "vacances": [
+    {
+      "titre": "Vacances",
+      "start": "2026-12-19T00:00:00.000Z",
+      "end": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "titre": "Vacances ",
+      "start": "2027-01-15T00:00:00.000Z",
+      "end": "2027-01-18T00:00:00.000Z"
+    }
+  ],
   "jeux": [
     {
       "id": 300,
