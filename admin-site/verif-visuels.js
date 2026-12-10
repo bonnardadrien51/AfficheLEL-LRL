@@ -214,7 +214,6 @@ async function loadSuivi(){
         for(const id of ["tableManquants","tablePng","emplacementGroups","tableInfos"]){
             document.getElementById(id).innerHTML = '<div class="empty">Contrôle non disponible — ce résultat ne signifie pas que tout est conforme.</div>';
         }
-        loadVacances();
         return;
     }
 
@@ -248,7 +247,6 @@ async function loadSuivi(){
     setupFilter("searchPng", "tablePng", png);
     setupEmplacementFilter("searchEmplacement", "emplacementGroups", sansEmplacement);
     setupInfosFilter("searchInfos", "tableInfos", infosManquantes);
-    loadVacances();
 
 }
 
@@ -290,3 +288,4 @@ function escapeHtml(value){
 }
 
 loadSuivi();
+loadVacances();
