@@ -2,6 +2,15 @@ name: Update agenda et ludothèque
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-json.js"
+      - "scripts/prepare-public.sh"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/update-calendar.yml"
   schedule:
     - cron: "0 5 * * *"
 
