@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1796914598875,
+    "generatedTime": 1796914691603,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
-            "size": 6690,
-            "hash": "6eae454bd4d662975775d4f1f46a23a5c378a24d3380c129af8770cbd67e0f50"
+            "size": 6903,
+            "hash": "5586fdff5db1fd966a08db294c6a67ae3e0b00d3d9cf06b05f64f45bb490d6db"
         },
         {
             "type": "file",
@@ -50,8 +50,8 @@
         {
             "type": "file",
             "name": "dashboard.php",
-            "size": 11499,
-            "hash": "fe6670a28bc14687a740915b469a9f5c47c063673cf03cb7e25409605de4cdc7"
+            "size": 13504,
+            "hash": "fd6ebdc716d7e2dcaf846a1ffdf971311d538dd14711f30d12cdf288836c0387"
         },
         {
             "type": "file",
@@ -81,19 +81,19 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "d9e4e65cc7684bd4709cb4b1c0cc42c2b86970c8adffd4c8dcab04103045da0b"
-        },
-        {
-            "type": "file",
-            "name": "media-picker.js",
-            "size": 16347,
-            "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
+            "hash": "8bf249e785c1e64850ff173bb02363e998a3ef319f44e39f4efb0631c27ccd42"
         },
         {
             "type": "file",
             "name": "media-picker.css",
             "size": 4899,
             "hash": "9468de6b45a47edc5d6dd81a2181793d0fba972ee13bc6a52b6e027f854ff81c"
+        },
+        {
+            "type": "file",
+            "name": "media-picker.js",
+            "size": 16347,
+            "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
         },
         {
             "type": "file",
@@ -121,7 +121,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "e467702812bbc84043c9c5d37220880410e3152c9ea92de6b0c5a496c3de2f02"
+            "hash": "8b543c7ba425e77812af31d536f1a6abd8057d6fc958e5a6f634f7403e72f1eb"
         },
         {
             "type": "file",
