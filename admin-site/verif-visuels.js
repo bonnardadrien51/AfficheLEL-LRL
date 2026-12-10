@@ -1,4 +1,5 @@
 const DATA_URL = "jeux-suivi.json";
+const VACANCES_URL = "vacances.json";
 
 function renderTable(container, list){
 
@@ -202,17 +203,27 @@ async function loadSuivi(){
 
     const updatedEl = document.getElementById("updated");
 
-    if(!data){
-        updatedEl.textContent = "Aucune donnée disponible pour le moment (première génération à venir).";
-        renderTable(document.getElementById("tableManquants"), []);
-        renderTable(document.getElementById("tablePng"), []);
-        renderEmplacementGroups(document.getElementById("emplacementGroups"), []);
-        renderInfosTable(document.getElementById("tableInfos"), []);
+    const connectionStatus = document.getElementById("connectionStatus");
+
+    if(!data || !Array.isArray(data.visuelsManquants) || !Array.isArray(data.pngRestants) ||
+       !Array.isArray(data.sansEmplacement) || !Array.isArray(data.infosManquantes) ||
+       !Number.isFinite(Number(data.total)) || Number(data.total) <= 0){
+        updatedEl.textContent = "Rapport indisponible ou incomplet : aucune conclusion ne peut être tirée.";
+        connectionStatus.textContent = "⚠️ Connexion/API non confirmée : rapport absent, incomplet ou sans jeux. Lance la régénération des données.";
+        connectionStatus.classList.add("error");
+        for(const id of ["tableManquants","tablePng","emplacementGroups","tableInfos"]){
+            document.getElementById(id).innerHTML = '<div class="empty">Contrôle non disponible — ce résultat ne signifie pas que tout est conforme.</div>';
+        }
+        loadVacances();
         return;
     }
 
     updatedEl.textContent =
-        `Dernière vérification : ${data.updated || "?"} — ${data.total || 0} jeu(x) au catalogue`;
+        `Dernière vérification : ${data.updated || "?"} — ${data.total} jeu(x) au catalogue`;
+    connectionStatus.textContent = data.apiOk
+        ? `✓ API de la ludothèque contactée avec succès — ${data.total} jeux récupérés.`
+        : "⚠️ La connexion à l'API n'est pas confirmée.";
+    connectionStatus.classList.add(data.apiOk ? "ok" : "error");
 
     const manquants = data.visuelsManquants || [];
     const png = data.pngRestants || [];
@@ -237,7 +248,45 @@ async function loadSuivi(){
     setupFilter("searchPng", "tablePng", png);
     setupEmplacementFilter("searchEmplacement", "emplacementGroups", sansEmplacement);
     setupInfosFilter("searchInfos", "tableInfos", infosManquantes);
+    loadVacances();
 
+}
+
+async function loadVacances(){
+    const container = document.getElementById("vacancesList");
+    const count = document.getElementById("countVacances");
+    try{
+        const response = await fetch(VACANCES_URL + "?t=" + Date.now());
+        if(!response.ok) throw new Error("HTTP " + response.status);
+        const data = await response.json();
+        const periods = Array.isArray(data.periods) ? data.periods : [];
+        count.textContent = periods.length;
+        if(!periods.length){
+            container.innerHTML = '<div class="empty">Aucune période de vacances détectée dans le calendrier.</div>';
+            return;
+        }
+        const fmt = value => new Date(value).toLocaleDateString("fr-FR", {
+            day:"numeric", month:"long", year:"numeric", timeZone:"Europe/Paris"
+        });
+        container.innerHTML = periods.map(period => {
+            const end = new Date(period.end);
+            end.setUTCDate(end.getUTCDate() - 1);
+            return '<div class="vacationItem">' +
+                '<div class="vacationTitle">' + escapeHtml(period.titre || "Vacances") + '</div>' +
+                '<div class="vacationDates">Du ' + escapeHtml(fmt(period.start)) +
+                ' au ' + escapeHtml(fmt(end.toISOString())) + '</div></div>';
+        }).join("");
+    }catch(error){
+        console.error("Erreur chargement périodes vacances :", error);
+        count.textContent = "!";
+        container.innerHTML = '<div class="empty">Impossible de charger vacances.json : ' + escapeHtml(error.message) + '</div>';
+    }
+}
+
+function escapeHtml(value){
+    return String(value ?? "").replace(/[&<>'"]/g, c => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;","\"":"&quot;"
+    }[c]));
 }
 
 loadSuivi();
