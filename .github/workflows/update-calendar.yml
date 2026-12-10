@@ -7,6 +7,8 @@ on:
       - main
     paths:
       - "scripts/generate-json.js"
+      - "admin-site/verif-visuels.php"
+      - "admin-site/verif-visuels.js"
       - "scripts/prepare-public.sh"
       - "package.json"
       - "package-lock.json"
