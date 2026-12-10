@@ -158,6 +158,15 @@ require __DIR__ . '/auth/guard.php';
             margin-bottom:8px;
         }
 
+        .actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+        .actionButton{display:inline-block;padding:11px 16px;border-radius:9px;background:#e8bed4;color:#142033;text-decoration:none;font-weight:700}
+        .actionButton.secondary{background:rgba(255,255,255,.13);color:white;border:1px solid rgba(255,255,255,.25)}
+        .statusBox{padding:12px 15px;border-radius:10px;background:rgba(255,255,255,.08);margin-bottom:28px;font-size:14px}
+        .statusBox.ok{border-left:4px solid #65d69a}
+        .statusBox.error{border-left:4px solid #ff8b8b;background:rgba(255,70,70,.12)}
+        .vacationItem{padding:12px 14px;margin-bottom:8px;border-radius:9px;background:rgba(255,255,255,.07)}
+        .vacationTitle{font-weight:700;margin-bottom:4px}
+        .vacationDates{font-size:13px;color:rgba(255,255,255,.7)}
         .champBadge{
             display:inline-block;
             padding:2px 8px;
@@ -180,6 +189,21 @@ require __DIR__ . '/auth/guard.php';
     <h1>Suivi des visuels de la ludothèque</h1>
     <div id="subtitle">Visuels manquants et jeux pas encore convertis en WebP</div>
     <div id="updated">Chargement...</div>
+
+    <div class="actions">
+        <a class="actionButton" href="https://leraffutludique.wixsite.com/besancon/_functions/importjeux" target="_blank" rel="noopener">🎲 Mettre à jour les jeux sur Wix</a>
+        <a class="actionButton secondary" href="https://github.com/bonnardadrien51/AfficheLEL-LRL/actions/workflows/update-calendar.yml" target="_blank" rel="noopener">↻ Régénérer le rapport et l’agenda</a>
+    </div>
+
+    <div id="connectionStatus" class="statusBox">Vérification de la connexion à la ludothèque…</div>
+
+    <div class="section">
+        <div class="sectionHeader">
+            <div class="sectionTitle">Périodes de vacances détectées</div>
+            <div class="sectionCount" id="countVacances">-</div>
+        </div>
+        <div id="vacancesList"><div class="empty">Chargement des périodes…</div></div>
+    </div>
 
     <div class="section">
         <div class="sectionHeader">
