@@ -44,6 +44,7 @@ on:
       - "agenda-lrl-paysage-4.html"
       - "agenda-lrl-paysage-6.html"
       - "img/**"
+      - "admin-site/**"
       - ".github/workflows/deploy-ovh.yml"
   workflow_dispatch:
 
@@ -79,7 +80,7 @@ jobs:
           log-level: standard
 
   deploy-admin:
-    if: ${{ github.event_name == 'workflow_dispatch' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
     runs-on: ubuntu-latest
     env:
       OVH_FTP_SERVER: ${{ secrets.OVH_FTP_SERVER }}
