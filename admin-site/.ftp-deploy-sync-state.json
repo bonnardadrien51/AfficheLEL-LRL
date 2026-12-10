@@ -1,0 +1,199 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1796914495482,
+    "data": [
+        {
+            "type": "file",
+            "name": ".gitignore",
+            "size": 16,
+            "hash": "ae03c3b6e3835fb567b34821e7304b6e5ed9a1bb7f37f2124e3185e948d7686f"
+        },
+        {
+            "type": "file",
+            "name": "absences.js",
+            "size": 4814,
+            "hash": "73080a29a2bab47d04cd3c1397416e75d620b366ea4ce613e8b8517617d4f8d7"
+        },
+        {
+            "type": "file",
+            "name": "admin.css",
+            "size": 4723,
+            "hash": "43b170af2b521d9cf195237ab557feb2f36fe672aa67cedbbc18499e8e004597"
+        },
+        {
+            "type": "file",
+            "name": "admin.js",
+            "size": 15248,
+            "hash": "4cc2964af006873338699710b3eb56d6ac480435e2f5ed23e4c3c746d97fb6ea"
+        },
+        {
+            "type": "file",
+            "name": "agenda-adherents.json",
+            "size": 1951,
+            "hash": "253417093aebf6063c04f029cf5235332eb24701380f4f29de176485c72eb3a7"
+        },
+        {
+            "type": "folder",
+            "name": "auth"
+        },
+        {
+            "type": "folder",
+            "name": "communication"
+        },
+        {
+            "type": "file",
+            "name": "dashboard.php",
+            "size": 11499,
+            "hash": "fe6670a28bc14687a740915b469a9f5c47c063673cf03cb7e25409605de4cdc7"
+        },
+        {
+            "type": "file",
+            "name": "evenements.php",
+            "size": 1567,
+            "hash": "4426e3126b1ff88e57219cc411a8906fbd6590b111457ea67ffdb0c7551fd432"
+        },
+        {
+            "type": "file",
+            "name": "generateur.js",
+            "size": 26277,
+            "hash": "0f4050de434fe25d93c84a5ed8addc2fff721401846bec2bb407045c040b4491"
+        },
+        {
+            "type": "file",
+            "name": "generateur.php",
+            "size": 7246,
+            "hash": "f49e739b833b2d4a21b49fa8643fc07a3827150736a0db021253c3ed7ab72dfb"
+        },
+        {
+            "type": "file",
+            "name": "index.php",
+            "size": 4628,
+            "hash": "2acece173588070082b912fc627f76599248b06ead00ada61c4273c7b3a24e2f"
+        },
+        {
+            "type": "file",
+            "name": "jeux-suivi.json",
+            "size": 52927,
+            "hash": "a514d3102869071cae834a64d36d60b711b95c0191082ce7406c375a4270782a"
+        },
+        {
+            "type": "file",
+            "name": "media-picker.css",
+            "size": 4899,
+            "hash": "9468de6b45a47edc5d6dd81a2181793d0fba972ee13bc6a52b6e027f854ff81c"
+        },
+        {
+            "type": "file",
+            "name": "media-picker.js",
+            "size": 16347,
+            "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
+        },
+        {
+            "type": "file",
+            "name": "status-overrides.json",
+            "size": 3,
+            "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        },
+        {
+            "type": "folder",
+            "name": "templates"
+        },
+        {
+            "type": "file",
+            "name": "vacances.css",
+            "size": 639,
+            "hash": "97760f973a55170f33bd3320d2fc9685a4da3ca831698f33e712faa067c0307b"
+        },
+        {
+            "type": "file",
+            "name": "vacances.js",
+            "size": 3828,
+            "hash": "03ad2faa1cf418f85a97f0a4c254ea78d5adfb51ac26f17a1908f4d214a1b1c4"
+        },
+        {
+            "type": "file",
+            "name": "vacances.json",
+            "size": 309,
+            "hash": "134cab3fc8b107a656681272a476009a160aa5bc7cf22afe9f1f89fa265f2454"
+        },
+        {
+            "type": "file",
+            "name": "vacances.php",
+            "size": 677,
+            "hash": "33f4fb75802f81f992690b747dcb9231cc8a8cb911d6868700559b9ea728ecac"
+        },
+        {
+            "type": "file",
+            "name": "verif-visuels.js",
+            "size": 9697,
+            "hash": "fe8cfbf0a5b1f3da0f24dc882c035217e7cb91a8424de6f356bc737b8e2cdd51"
+        },
+        {
+            "type": "file",
+            "name": "verif-visuels.php",
+            "size": 7495,
+            "hash": "40883468ef5a56d0307d9520682539bb534364136d54f7ae61228fed30d7ad34"
+        },
+        {
+            "type": "file",
+            "name": "auth/.htaccess",
+            "size": 53,
+            "hash": "ab322bbc19a1ce12f079be68671eb0cae67ed5ee98f08999fc0164aae4e2aa14"
+        },
+        {
+            "type": "file",
+            "name": "auth/guard.php",
+            "size": 181,
+            "hash": "d1d262eabfab114b56c3f4280b0e12c71270dbc84ae9f3a204efc499a7d125a7"
+        },
+        {
+            "type": "file",
+            "name": "auth/logout.php",
+            "size": 288,
+            "hash": "14bff48ad0969d5b4467504a82b64e73445315ba702b8daf77f9e510f4ff34d4"
+        },
+        {
+            "type": "file",
+            "name": "communication/communication.json",
+            "size": 4627,
+            "hash": "7565abcc0f23e23b5c99d0442129f9c4cfd45e6543f03f3ed9c82abb22f34f1e"
+        },
+        {
+            "type": "file",
+            "name": "communication/generiques.json",
+            "size": 6108,
+            "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
+        },
+        {
+            "type": "file",
+            "name": "communication/evenements.php",
+            "size": 3533,
+            "hash": "5a6c7bc04added547847152ec135721ba893876a4d53a479c7975aaa3f7884eb"
+        },
+        {
+            "type": "file",
+            "name": "communication/generiques.php",
+            "size": 12365,
+            "hash": "f979cd41edbde3a20173478578ae6a4242a40fc4379e5ec412dc4bc7cb633dba"
+        },
+        {
+            "type": "file",
+            "name": "communication/mails.json",
+            "size": 18625,
+            "hash": "eb5e3daabb5cf1632d13224be37987f19de4d608ca39f1d239ca486ba5917617"
+        },
+        {
+            "type": "file",
+            "name": "communication/mails.php",
+            "size": 23022,
+            "hash": "d8922a1b4a807a3462085f412cda5c52418b01fe06b9dd4f69a748446c32bbd8"
+        },
+        {
+            "type": "file",
+            "name": "templates/templates.json",
+            "size": 6105,
+            "hash": "9289457c6a3c3908a5d4397455e3681a5cc2b726641379481928fef8bc29e700"
+        }
+    ]
+}

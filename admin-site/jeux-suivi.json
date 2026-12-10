@@ -1,0 +1,1309 @@
+{
+  "updated": "10/12/2026 15:54:49",
+  "total": 271,
+  "apiOk": true,
+  "visuelsManquants": [
+    {
+      "id": 196,
+      "titre": "DTC",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_DTC.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=196",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 264,
+      "titre": "Courtisans",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Courtisans-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=264",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 280,
+      "titre": "Faraway - Sous Un Ciel d'Etoiles",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "extension",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Faraway-ext2-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=280",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 287,
+      "titre": "Suspects Pocket - La Disparition Du Professeur Fairchild",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Suspects_LaDisparitionDuProfesseurFairchild-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=287",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 288,
+      "titre": "Gang of Dice",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR-GangOfDice-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=288",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 293,
+      "titre": "Lacuna",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "jeuxadeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_lacuna-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=293",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 296,
+      "titre": "Trek 12+1 - Carnet de voyage en Himalaya",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Trek12_1-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=296",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 297,
+      "titre": "2 Pommes 3 Pains",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_3Pommes2Pains-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=297",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 298,
+      "titre": "Istanbul",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_istanbul.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=298",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 299,
+      "titre": "Garden Rush",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "jeuxadeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_GardenRush.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=299",
+      "isPng": false,
+      "visuelManquant": true
+    },
+    {
+      "id": 300,
+      "titre": "Unlock - 15 - New Game Adventures",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "unlock",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_NewGame-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=300",
+      "isPng": false,
+      "visuelManquant": true
+    }
+  ],
+  "pngRestants": [],
+  "sansEmplacement": [
+    {
+      "lieu": "Le Raffut Ludique - Avanne",
+      "jeux": [
+        {
+          "id": 66,
+          "titre": "6 qui prend",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_6QuiPrend-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=66"
+        },
+        {
+          "id": 67,
+          "titre": "Bang",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Bang-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=67"
+        },
+        {
+          "id": 244,
+          "titre": "Blokus",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Blokus-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=244"
+        },
+        {
+          "id": 68,
+          "titre": "Bohnanza",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_BOHNANZA-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=68"
+        },
+        {
+          "id": 265,
+          "titre": "Boreal",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Boreal-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=265"
+        },
+        {
+          "id": 69,
+          "titre": "Boursicocotte",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Boursicocotte-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=69"
+        },
+        {
+          "id": 71,
+          "titre": "Camelot",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Camelot-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=71"
+        },
+        {
+          "id": 45,
+          "titre": "Carcassonne",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Carcassonne-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=45"
+        },
+        {
+          "id": 254,
+          "titre": "Cartographers",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_cartographers-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=254"
+        },
+        {
+          "id": 255,
+          "titre": "Cartographers - Heroes",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Cartographers_Heroes-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=255"
+        },
+        {
+          "id": 43,
+          "titre": "Celestia",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Celestia-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=43"
+        },
+        {
+          "id": 48,
+          "titre": "Chronicles of crime",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ChroniclesOfCrime-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=48"
+        },
+        {
+          "id": 286,
+          "titre": "Coco Ninja",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_CocoNinja-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=286"
+        },
+        {
+          "id": 73,
+          "titre": "Code Names",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_CodeNames-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=73"
+        },
+        {
+          "id": 147,
+          "titre": "Code Names",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_CodeNames-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=147"
+        },
+        {
+          "id": 72,
+          "titre": "Code Names Images",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_CodeNamesImages-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=72"
+        },
+        {
+          "id": 75,
+          "titre": "Contrario",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Contrario-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=75"
+        },
+        {
+          "id": 264,
+          "titre": "Courtisans",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Courtisans-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=264"
+        },
+        {
+          "id": 76,
+          "titre": "Dany",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Dany-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=76"
+        },
+        {
+          "id": 193,
+          "titre": "Deckscape - 04 - Le mystère de l'eldorado",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Deckscape_4_Eldorado-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=193"
+        },
+        {
+          "id": 78,
+          "titre": "Deep Sea Adventures",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_DeepSeaAdventures-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=78"
+        },
+        {
+          "id": 267,
+          "titre": "Dékal",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_dekal-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=267"
+        },
+        {
+          "id": 179,
+          "titre": "Dicycle Race",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_DicycleRace-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=179"
+        },
+        {
+          "id": 79,
+          "titre": "Difference",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Difference-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=79"
+        },
+        {
+          "id": 214,
+          "titre": "Duplik",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Duplik-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=214"
+        },
+        {
+          "id": 81,
+          "titre": "Galerapagos",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Galerapagos-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=81"
+        },
+        {
+          "id": 82,
+          "titre": "Halli Galli",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_HalliGalli-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=82"
+        },
+        {
+          "id": 186,
+          "titre": "Hands up",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_HandsUp-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=186"
+        },
+        {
+          "id": 208,
+          "titre": "Héros a louer",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_HerosALouer-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=208"
+        },
+        {
+          "id": 124,
+          "titre": "Into The Blue",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_IntoTheBlue-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=124"
+        },
+        {
+          "id": 298,
+          "titre": "Istanbul",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_istanbul.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=298"
+        },
+        {
+          "id": 243,
+          "titre": "J apprends mes tables de multiplication",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_JApprendsMesTablesDeMultiplication-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=243"
+        },
+        {
+          "id": 200,
+          "titre": "King of New York",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_KingOfNewYork-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=200"
+        },
+        {
+          "id": 85,
+          "titre": "Klimato",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Klimato-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=85"
+        },
+        {
+          "id": 294,
+          "titre": "L'île des Mookies",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_ile_des_mookies-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=294"
+        },
+        {
+          "id": 225,
+          "titre": "L'lie des prédateur",
+          "categorie": "microgames",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LIleDesPredateurs-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=225"
+        },
+        {
+          "id": 86,
+          "titre": "La Guerre Des Moutons",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LaGuerreDesMoutons-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=86"
+        },
+        {
+          "id": 293,
+          "titre": "Lacuna",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_lacuna-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=293"
+        },
+        {
+          "id": 204,
+          "titre": "Les Aventuriers du Rail - Extension Inde & Suisse ",
+          "categorie": "extension",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LesAventuriersDuRail_IndeEtSuisse-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=204"
+        },
+        {
+          "id": 97,
+          "titre": "Les Taxis de la Marne",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TaxisDeLaMarne-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=97"
+        },
+        {
+          "id": 87,
+          "titre": "Limite Limite",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LimiteLimite-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=87"
+        },
+        {
+          "id": 180,
+          "titre": "Loco Momo",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LocoMomo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=180"
+        },
+        {
+          "id": 269,
+          "titre": "Marabunta",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Marabunta-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=269"
+        },
+        {
+          "id": 227,
+          "titre": "Mégalopolis",
+          "categorie": "microgames",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Megalopolis-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=227"
+        },
+        {
+          "id": 263,
+          "titre": "Middle Ages",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_MiddleAges-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=263"
+        },
+        {
+          "id": 88,
+          "titre": "Milles bornes",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_MillesBornes-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=88"
+        },
+        {
+          "id": 89,
+          "titre": "Minivilles",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Minivilles-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=89"
+        },
+        {
+          "id": 119,
+          "titre": "Mistigri",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Mistigri-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=119"
+        },
+        {
+          "id": 289,
+          "titre": "Mon Premier Unlock! - Histoires De Canard",
+          "categorie": "grandsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_MonPremierUnlock_HistoireDeCanard-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=289"
+        },
+        {
+          "id": 111,
+          "titre": "Mr Jack - London",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_MrJack-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=111"
+        },
+        {
+          "id": 207,
+          "titre": "My City - Roll & Write",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_MyCity_RollAndWrite-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=207"
+        },
+        {
+          "id": 281,
+          "titre": "Odin",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Odin-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=281"
+        },
+        {
+          "id": 90,
+          "titre": "Papayoo",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Papayoo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=90"
+        },
+        {
+          "id": 184,
+          "titre": "Paquet de Chips",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PaquetDeChips-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=184"
+        },
+        {
+          "id": 112,
+          "titre": "Patchwork",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Patchwork-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=112"
+        },
+        {
+          "id": 92,
+          "titre": "Pigeon pigeon",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PigeonPigeon-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=92"
+        },
+        {
+          "id": 240,
+          "titre": "Pitit Kems",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PititKems-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=240"
+        },
+        {
+          "id": 247,
+          "titre": "Pizza Time",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PizzaTime-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=247"
+        },
+        {
+          "id": 197,
+          "titre": "Punto",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Punto-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=197"
+        },
+        {
+          "id": 276,
+          "titre": "Sagrada",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Sagrada-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=276"
+        },
+        {
+          "id": 114,
+          "titre": "Schotten Totten",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_SchottenToten-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=114"
+        },
+        {
+          "id": 115,
+          "titre": "Schotten Totten 2",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_SchottenToten2-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=115"
+        },
+        {
+          "id": 172,
+          "titre": "Sea Salt And Paper",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_SeaSaltAndPaper-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=172"
+        },
+        {
+          "id": 93,
+          "titre": "Service compris",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ServiceCompris-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=93"
+        },
+        {
+          "id": 187,
+          "titre": "Shadows Amsterdam",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ShadowsAmsterdam-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=187"
+        },
+        {
+          "id": 63,
+          "titre": "Sherlock Holmes - Détective Conseil : Jack Eventreur et Aventures à West End",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_SherlockHolmesDetectiveConseil_Jack&WestEnd-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=63"
+        },
+        {
+          "id": 259,
+          "titre": "Sixto",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_Sixto-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=259"
+        },
+        {
+          "id": 222,
+          "titre": "Skull",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Skull-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=222"
+        },
+        {
+          "id": 177,
+          "titre": "Splito",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Splito-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=177"
+        },
+        {
+          "id": 96,
+          "titre": "Stupide vautour",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_StupideVautour-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=96"
+        },
+        {
+          "id": 116,
+          "titre": "Tea for 2",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TeaFor2-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=116"
+        },
+        {
+          "id": 211,
+          "titre": "That's Not a Hat",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ThatsNotAHat-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=211"
+        },
+        {
+          "id": 98,
+          "titre": "The crew",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TheCrew1-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=98"
+        },
+        {
+          "id": 99,
+          "titre": "The crew - Mission sous-marine",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TheCrew2-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=99"
+        },
+        {
+          "id": 101,
+          "titre": "The mind",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TheMind-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=101"
+        },
+        {
+          "id": 102,
+          "titre": "Time s Up : Family (Version Verte)",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_TimesUpFamilyVert-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=102"
+        },
+        {
+          "id": 283,
+          "titre": "Tower Up",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_TowerUp-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=283"
+        },
+        {
+          "id": 206,
+          "titre": "Trio",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Trio-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=206"
+        },
+        {
+          "id": 291,
+          "titre": "Twin It !",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Twinit-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=291"
+        },
+        {
+          "id": 300,
+          "titre": "Unlock - 15 - New Game Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_NewGame-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=300"
+        },
+        {
+          "id": 104,
+          "titre": "Wazabi",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Wazabi-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=104"
+        },
+        {
+          "id": 105,
+          "titre": "Welcome To",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_WelcomeTo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=105"
+        },
+        {
+          "id": 176,
+          "titre": "Welcome to the moon",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_WelcomeToTheMoon-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=176"
+        },
+        {
+          "id": 199,
+          "titre": "Whiste Stop",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_WhisteStop-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=199"
+        },
+        {
+          "id": 274,
+          "titre": "World Wonders",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/CR_WorldWonders-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=274"
+        },
+        {
+          "id": 241,
+          "titre": "Zanimatch",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Zanimatch-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=241"
+        }
+      ]
+    },
+    {
+      "lieu": "Le Raffut Ludique - Muizon",
+      "jeux": [
+        {
+          "id": 143,
+          "titre": "7 Wonders Architechs",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_7WondersArchitechs-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=143"
+        },
+        {
+          "id": 171,
+          "titre": "Brothers",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Brothers-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=171"
+        },
+        {
+          "id": 169,
+          "titre": "Carcassonne",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Carcassonne-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=169"
+        },
+        {
+          "id": 144,
+          "titre": "Carcassonne Big Box",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_CarcassonneBigBox-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=144"
+        },
+        {
+          "id": 145,
+          "titre": "Celestia",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Celestia-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=145"
+        },
+        {
+          "id": 146,
+          "titre": "Century - La route des épices",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Century_LaRouteDesEpices-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=146"
+        },
+        {
+          "id": 170,
+          "titre": "Code Names",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_CodeNames-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=170"
+        },
+        {
+          "id": 117,
+          "titre": "Diamoniak",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Diamoniak-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=117"
+        },
+        {
+          "id": 148,
+          "titre": "Dice Forge",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_DiceForge-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=148"
+        },
+        {
+          "id": 164,
+          "titre": "Dixit Odyssey",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Dixit_Odyssey-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=164"
+        },
+        {
+          "id": 149,
+          "titre": "Get on board",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_GetOnBoard-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=149"
+        },
+        {
+          "id": 150,
+          "titre": "La Guerre Des Moutons",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LaGuerreDesMoutons-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=150"
+        },
+        {
+          "id": 151,
+          "titre": "Les aventuriers du rail - Londres",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LesAventuriersDuRailLondres-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=151"
+        },
+        {
+          "id": 152,
+          "titre": "Minivilles",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Minivilles-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=152"
+        },
+        {
+          "id": 159,
+          "titre": "Munchkin",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Munchkin-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=159"
+        },
+        {
+          "id": 153,
+          "titre": "Patchwork",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Patchwork-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=153"
+        },
+        {
+          "id": 155,
+          "titre": "Pigeon pigeon",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PigeonPigeon-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=155"
+        },
+        {
+          "id": 154,
+          "titre": "Pigeon pigeon 2",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_PigeonPigeon2-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=154"
+        },
+        {
+          "id": 156,
+          "titre": "Pioupiou",
+          "categorie": "petitsjeuxdestouspetits",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Pioupiou-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=156"
+        },
+        {
+          "id": 175,
+          "titre": "Project L",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ProjectL-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=175"
+        },
+        {
+          "id": 157,
+          "titre": "Pylos",
+          "categorie": "jeuxadeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Pylos-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=157"
+        },
+        {
+          "id": 216,
+          "titre": "Recto verso",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_RectoVerso-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=216"
+        },
+        {
+          "id": 158,
+          "titre": "Santorini",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Santorini-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=158"
+        },
+        {
+          "id": 160,
+          "titre": "Skyjo",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Skyjo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=160"
+        },
+        {
+          "id": 161,
+          "titre": "Takenono",
+          "categorie": "grandsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Takenoko-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=161"
+        },
+        {
+          "id": 162,
+          "titre": "Twin It !",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Twinit-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=162"
+        },
+        {
+          "id": 131,
+          "titre": "Unlock - 01 - Escape Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Escape_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=131"
+        },
+        {
+          "id": 132,
+          "titre": "Unlock - 02 - Mystery Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Mystery_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=132"
+        },
+        {
+          "id": 133,
+          "titre": "Unlock - 03 - Secret Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Secret_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=133"
+        },
+        {
+          "id": 191,
+          "titre": "Unlock - 03 - Secret Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Secret_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=191"
+        },
+        {
+          "id": 134,
+          "titre": "Unlock - 04 - Exotic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Exotic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=134"
+        },
+        {
+          "id": 192,
+          "titre": "Unlock - 04 - Exotic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Exotic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=192"
+        },
+        {
+          "id": 135,
+          "titre": "Unlock - 05 - Heroic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Heroic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=135"
+        },
+        {
+          "id": 136,
+          "titre": "Unlock - 06 - Timeless Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Timeless_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=136"
+        },
+        {
+          "id": 137,
+          "titre": "Unlock - 07 - Epic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Epic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=137"
+        },
+        {
+          "id": 190,
+          "titre": "Unlock - 07 - Epic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Epic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=190"
+        },
+        {
+          "id": 138,
+          "titre": "Unlock - 08 - Mythic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Mythic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=138"
+        },
+        {
+          "id": 189,
+          "titre": "Unlock - 08 - Mythic Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Mythic_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=189"
+        },
+        {
+          "id": 139,
+          "titre": "Unlock - 09 - Legendary Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Legendary_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=139"
+        },
+        {
+          "id": 140,
+          "titre": "Unlock - 10 - Game Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Game_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=140"
+        },
+        {
+          "id": 141,
+          "titre": "Unlock - 11 - Extraordinary Adventures",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_Extraordinary-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=141"
+        },
+        {
+          "id": 142,
+          "titre": "Unlock - Star Wars",
+          "categorie": "unlock",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_StarWars_LOW-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=142"
+        },
+        {
+          "id": 39,
+          "titre": "Vélonimo",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Velonimo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=39"
+        },
+        {
+          "id": 163,
+          "titre": "Welcome To",
+          "categorie": "petitsjeux",
+          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_WelcomeTo-min.webp",
+          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=163"
+        }
+      ]
+    }
+  ],
+  "infosManquantes": [
+    {
+      "id": 201,
+      "titre": "Arcana",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Arcana-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=201",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 286,
+      "titre": "Coco Ninja",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_CocoNinja-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=286",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 193,
+      "titre": "Deckscape - 04 - Le mystère de l'eldorado",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Deckscape_4_Eldorado-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=193",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 30,
+      "titre": "Dixit",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Dixit-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=30",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 214,
+      "titre": "Duplik",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Duplik-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=214",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 279,
+      "titre": "Faraway - Le Peuple Du Dessous",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "extension",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_FarawayExt1-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=279",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 280,
+      "titre": "Faraway - Sous Un Ciel d'Etoiles",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "extension",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Faraway-ext2-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=280",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 288,
+      "titre": "Gang of Dice",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR-GangOfDice-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=288",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 243,
+      "titre": "J apprends mes tables de multiplication",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeuxdestouspetits",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_JApprendsMesTablesDeMultiplication-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=243",
+      "manquants": [
+        "Joueurs",
+        "Durée",
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 225,
+      "titre": "L'lie des prédateur",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "microgames",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LIleDesPredateurs-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=225",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 87,
+      "titre": "Limite Limite",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_LimiteLimite-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=87",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 227,
+      "titre": "Mégalopolis",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "microgames",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Megalopolis-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=227",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 260,
+      "titre": "Mon P'tit Everdell",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeuxdestouspetits",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_MonPtitEverdell-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=260",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 289,
+      "titre": "Mon Premier Unlock! - Histoires De Canard",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeuxdestouspetits",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_MonPremierUnlock_HistoireDeCanard-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=289",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 159,
+      "titre": "Munchkin",
+      "lieu": "Le Raffut Ludique - Muizon",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Munchkin-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=159",
+      "manquants": [
+        "Âge min",
+        "Durée"
+      ]
+    },
+    {
+      "id": 213,
+      "titre": "Pandemic - Zone Rouge - Amérique du Nord",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Pandemic_ZoneRouge_AmeriqueDuNord-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=213",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 153,
+      "titre": "Patchwork",
+      "lieu": "Le Raffut Ludique - Muizon",
+      "categorie": "jeuxadeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Patchwork-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=153",
+      "manquants": [
+        "Durée"
+      ]
+    },
+    {
+      "id": 112,
+      "titre": "Patchwork",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "jeuxadeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Patchwork-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=112",
+      "manquants": [
+        "Durée"
+      ]
+    },
+    {
+      "id": 187,
+      "titre": "Shadows Amsterdam",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_ShadowsAmsterdam-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=187",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 259,
+      "titre": "Sixto",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Sixto-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=259",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 287,
+      "titre": "Suspects Pocket - La Disparition Du Professeur Fairchild",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "grandsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Suspects_LaDisparitionDuProfesseurFairchild-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=287",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 296,
+      "titre": "Trek 12+1 - Carnet de voyage en Himalaya",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "petitsjeux",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_Trek12_1-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=296",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 300,
+      "titre": "Unlock - 15 - New Game Adventures",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "unlock",
+      "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_UNLOCK_NewGame-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=300",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    },
+    {
+      "id": 275,
+      "titre": "Unlock - A La Poursuite Du Masque de Fer",
+      "lieu": "Le Raffut Ludique - Avanne",
+      "categorie": "unlock",
+      "image": "https://leraffutludique.fr/public/images/jeux/CR_UNLOCK_MasqueDeFer-min.webp",
+      "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=275",
+      "manquants": [
+        "Règles (PDF/lien)"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
-  "updated": "02/09/2026 23:23:22",
+  "updated": "10/12/2026 15:54:49",
   "total": 271,
+  "apiOk": true,
   "visuelsManquants": [
     {
       "id": 196,
@@ -301,13 +302,6 @@
           "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=81"
         },
         {
-          "id": 120,
-          "titre": "Get on board",
-          "categorie": "grandsjeux",
-          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_GetOnBoard-min.webp",
-          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=120"
-        },
-        {
           "id": 82,
           "titre": "Halli Galli",
           "categorie": "petitsjeux",
@@ -348,13 +342,6 @@
           "categorie": "petitsjeuxdestouspetits",
           "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_JApprendsMesTablesDeMultiplication-min.webp",
           "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=243"
-        },
-        {
-          "id": 110,
-          "titre": "Jaipur",
-          "categorie": "jeuxadeux",
-          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_JAIPUR-min.webp",
-          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=110"
         },
         {
           "id": 200,
@@ -432,13 +419,6 @@
           "categorie": "jeuxadeux",
           "image": "https://leraffutludique.fr/public/images/jeux/CR_Marabunta-min.webp",
           "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=269"
-        },
-        {
-          "id": 234,
-          "titre": "Maudit Mot Dit",
-          "categorie": "petitsjeux",
-          "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_MauditMotDit-min.webp",
-          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=234"
         },
         {
           "id": 227,
@@ -551,13 +531,6 @@
           "categorie": "petitsjeux",
           "image": "https://leraffutludique.fr/public/images/jeux/COVER_RESIZE_Punto-min.webp",
           "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=197"
-        },
-        {
-          "id": 277,
-          "titre": "Rivages",
-          "categorie": "petitsjeux",
-          "image": "https://leraffutludique.fr/public/images/jeux/CR_Rivages-min.webp",
-          "url": "https://leraffutludique-online.fr:1880/lrl/box?id_titre_jeu=277"
         },
         {
           "id": 276,
