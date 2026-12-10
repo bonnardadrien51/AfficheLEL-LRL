@@ -1029,6 +1029,12 @@ async function main() {
         error.message
       );
 
+      throw new Error("La connexion à l'API de la ludothèque a échoué : " + error.message);
+
+    }
+
+    if (!Array.isArray(allGames) || allGames.length === 0) {
+      throw new Error("L'API de la ludothèque n'a retourné aucun jeu. Aucune donnée vide ne sera publiée.");
     }
 
     const newestGames =
@@ -1090,6 +1096,32 @@ async function main() {
       JSON.stringify(agenda, null, 2),
       "utf8"
     );
+
+    // Rapport de contrôle consommé par l'administration.
+    const jeuxSuivi = {
+      updated: new Date().toLocaleString("fr-FR", { timeZone: "Europe/Paris" }),
+      total: allGames.length,
+      apiOk: true,
+      visuelsManquants: imageReport.filter(j => j.visuelManquant),
+      pngRestants: imageReport.filter(j => j.isPng),
+      sansEmplacement: emplacementReport,
+      infosManquantes: missingInfoReport
+    };
+
+    fs.writeFileSync("jeux-suivi.json", JSON.stringify(jeuxSuivi, null, 2), "utf8");
+
+    fs.mkdirSync("admin-site", { recursive: true });
+    fs.writeFileSync("admin-site/jeux-suivi.json", JSON.stringify(jeuxSuivi, null, 2), "utf8");
+
+    // Le bandeau vacances lit ce fichier directement dans /agenda-admin/.
+    const vacancesData = {
+      updated: new Date().toISOString(),
+      periods: vacationPeriods
+    };
+    fs.writeFileSync("admin-site/vacances.json", JSON.stringify(vacancesData, null, 2), "utf8");
+
+    console.log("✓ Rapport ludothèque généré : " + allGames.length + " jeux");
+    console.log("✓ Périodes de vacances détectées : " + vacationPeriods.length);
 
     console.log(
       `\n✓ agenda.json généré : ${allEvents.length} événements`
