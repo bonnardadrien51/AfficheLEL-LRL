@@ -245,7 +245,7 @@ require __DIR__ . '/auth/guard.php';
 
 </div>
 
-<script src="verif-visuels.js"></script>
+<script src="verif-visuels.js?v=20261210-2"></script>
 
 </body>
 
