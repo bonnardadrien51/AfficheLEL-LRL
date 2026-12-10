@@ -40,6 +40,7 @@ h2{font-size:22px;margin:30px 0 12px}
 .formatBtn.primary{background:#e97126}
 .loading,.empty,.error{grid-column:1/-1;text-align:center;color:#a9b0cc;padding:14px}
 .note{margin-top:25px;padding:14px 16px;background:#111a3b;border-radius:12px;color:#c6cbe0}
+.vacationList{margin-top:12px;display:grid;gap:8px}.vacationItem{padding:10px 12px;border-radius:9px;background:#0a1330}.vacationTitle{font-weight:800}.vacationDates{font-size:13px;color:#a9b0cc}.vacationCount{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:20px;background:#3a4066;font-size:13px}
 @media(max-width:600px){body{padding:14px}header img{height:55px}h1{font-size:28px}.logout{margin-left:0}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -79,7 +80,7 @@ h2{font-size:22px;margin:30px 0 12px}
 <div class="grid">
 <a class="card" href="https://leraffutludique.wixsite.com/besancon/_functions/importjeux" target="_blank" rel="noopener"><div class="icon">🎲</div><h3>Mettre à jour les jeux sur Wix</h3><p>Lancer l’import des jeux du Raffut Ludique sur le site Wix.</p></a>
 <a class="card" href="generateur.php"><div class="icon">🖼️</div><h3>Générateur</h3><p>Créer les visuels et affiches à partir des données d'événements.</p></a>
-<a class="card" href="verif-visuels.php"><div class="icon">🔎</div><h3>Vérification des visuels</h3><p>Contrôler les visuels et les éléments nécessaires.</p></a>
+<div class="card"><div class="icon">🏖️</div><h3>Périodes de vacances détectées <span class="vacationCount" id="vacationCount">…</span></h3><p>Prochaines périodes récupérées depuis le calendrier Google.</p><div class="vacationList" id="vacationList"><div class="loading">Chargement des périodes…</div></div></div>
 <a class="card" href="vacances.php"><div class="icon">🏖️</div><h3>Absences</h3><p>Gestion des périodes d’absence et vacances.</p></a>
 </div>
 
@@ -89,6 +90,37 @@ h2{font-size:22px;margin:30px 0 12px}
 <script>
 const PUBLIC_BASE = "https://letabliludique.fr/agenda/";
 const EVENTS_URL = "../agenda/agenda.json";
+
+async function loadVacationPeriods(){
+    const list = document.getElementById("vacationList");
+    const count = document.getElementById("vacationCount");
+    try{
+        const response = await fetch("vacances.json?t=" + Date.now());
+        if(!response.ok) throw new Error("HTTP " + response.status);
+        const data = await response.json();
+        const periods = Array.isArray(data.periods) ? data.periods : [];
+        count.textContent = periods.length;
+        if(!periods.length){
+            list.innerHTML = '<div class="vacationDates">Aucune période détectée.</div>';
+            return;
+        }
+        const fmt = value => new Date(value).toLocaleDateString("fr-FR", {
+            day:"numeric", month:"long", year:"numeric", timeZone:"Europe/Paris"
+        });
+        list.innerHTML = periods.map(period => {
+            const lastDay = new Date(period.end);
+            lastDay.setUTCDate(lastDay.getUTCDate() - 1);
+            return '<div class="vacationItem">' +
+                '<div class="vacationTitle">' + escapeHtml(period.titre || "Vacances") + '</div>' +
+                '<div class="vacationDates">Du ' + escapeHtml(fmt(period.start)) +
+                ' au ' + escapeHtml(fmt(lastDay.toISOString())) + '</div></div>';
+        }).join("");
+    }catch(error){
+        console.error("Erreur chargement des vacances :", error);
+        count.textContent = "!";
+        list.innerHTML = '<div class="vacationDates">Impossible de charger les périodes.</div>';
+    }
+}
 
 function escapeHtml(value){
     return String(value ?? "").replace(/[&<>'"]/g, c => ({
@@ -229,6 +261,7 @@ async function loadAgenda(){
 
 renderParamLinks();
 loadAgenda();
+loadVacationPeriods();
 </script>
 </body>
 </html>
