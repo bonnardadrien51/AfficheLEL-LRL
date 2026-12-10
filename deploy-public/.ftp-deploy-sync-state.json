@@ -1,7 +1,7 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1796842001068,
+    "generatedTime": 1796912858873,
     "data": [
         {
             "type": "file",
@@ -126,20 +126,20 @@
         {
             "type": "file",
             "name": "agenda.json",
-            "size": 163039,
-            "hash": "f59574ff4654ad82737a651579f2a911e56529a13945ecfd10364f128adacd68"
-        },
-        {
-            "type": "file",
-            "name": "evenement-script.js",
-            "size": 13581,
-            "hash": "b1c0f20564c31a486728a3a3f4d80602522d5d69b16fb324807deee7fd41b50d"
+            "size": 184250,
+            "hash": "3d63afab191fcd0e4ba58d64e95ca4b414d2e7cbae9fe38532e1d7c10f43f00e"
         },
         {
             "type": "file",
             "name": "ce-mois.html",
             "size": 1426,
             "hash": "01c0ec1c38d78cd71809d4321e0272906111be4abbb9f2139fca4c276223c331"
+        },
+        {
+            "type": "file",
+            "name": "evenement-script.js",
+            "size": 13581,
+            "hash": "b1c0f20564c31a486728a3a3f4d80602522d5d69b16fb324807deee7fd41b50d"
         },
         {
             "type": "file",
@@ -243,9 +243,9 @@
         },
         {
             "type": "file",
-            "name": "img/LELmarche.png",
-            "size": 18558,
-            "hash": "c52d11fc0a4f143373894db187997649bd352ab30f9c7734905451c57a179742"
+            "name": "img/FondTransparentCarre.png",
+            "size": 284695,
+            "hash": "9f43b1c8df7e892506c82a67c0418f68befb5351496945eb68f93c29ac9675a1"
         },
         {
             "type": "file",
@@ -255,15 +255,15 @@
         },
         {
             "type": "file",
-            "name": "img/FondTransparentCarre.png",
-            "size": 284695,
-            "hash": "9f43b1c8df7e892506c82a67c0418f68befb5351496945eb68f93c29ac9675a1"
-        },
-        {
-            "type": "file",
             "name": "img/bleu.png",
             "size": 49710,
             "hash": "30f466599b2b0875b302a0706f0a5309de7afe68ad21305bdb57f4070d61b024"
+        },
+        {
+            "type": "file",
+            "name": "img/LELmarche.png",
+            "size": 18558,
+            "hash": "c52d11fc0a4f143373894db187997649bd352ab30f9c7734905451c57a179742"
         },
         {
             "type": "folder",
@@ -298,14 +298,14 @@
             "hash": "37a52e4d659a3c0a145ff0b057b0ded20ab2d0e7b63d9d0588ac726a7d2474d7"
         },
         {
+            "type": "folder",
+            "name": "img/logos"
+        },
+        {
             "type": "file",
             "name": "img/logo-raffut.svg",
             "size": 627633,
             "hash": "7cf63f473edfb4131ad57fd4e2d2bf6c6d02bc90ca961933e54b1553efc21b7d"
-        },
-        {
-            "type": "folder",
-            "name": "img/logos"
         },
         {
             "type": "file",
@@ -327,15 +327,15 @@
         },
         {
             "type": "file",
-            "name": "img/categories/LELmarche.svg",
-            "size": 2244,
-            "hash": "e81b99e0509a4061a53473b3451f4a795c59737a0a7e52d24172ff7f0a142af6"
-        },
-        {
-            "type": "file",
             "name": "img/categories/LELpartenaire.svg",
             "size": 2244,
             "hash": "fca92fdb90a7bfe1ccbc38134bca1bd31bd1add2d57395cbea3980cd20ae781f"
+        },
+        {
+            "type": "file",
+            "name": "img/categories/LELmarche.svg",
+            "size": 2244,
+            "hash": "e81b99e0509a4061a53473b3451f4a795c59737a0a7e52d24172ff7f0a142af6"
         },
         {
             "type": "file",
@@ -351,15 +351,15 @@
         },
         {
             "type": "file",
-            "name": "img/evenements/20260522_155611.jpg",
-            "size": 1219180,
-            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
-        },
-        {
-            "type": "file",
             "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
             "size": 2200346,
             "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/20260522_155611.jpg",
+            "size": 1219180,
+            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
         },
         {
             "type": "file",
@@ -435,6 +435,12 @@
         },
         {
             "type": "file",
+            "name": "img/imageEvent/LivingForest.jpg",
+            "size": 881449,
+            "hash": "272f83beba92a6cff295e3272235fce6f732fb859574cf9a9b9d67bf582c35cd"
+        },
+        {
+            "type": "file",
             "name": "img/imageEvent/Micronora.png",
             "size": 2178064,
             "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
@@ -444,12 +450,6 @@
             "name": "img/imageEvent/MiddleAge.jpg",
             "size": 911509,
             "hash": "72466a3bd093096b5a22c7fa97eb8fb530a02805488d4e96eba2ef36efb71c38"
-        },
-        {
-            "type": "file",
-            "name": "img/imageEvent/LivingForest.jpg",
-            "size": 881449,
-            "hash": "272f83beba92a6cff295e3272235fce6f732fb859574cf9a9b9d67bf582c35cd"
         },
         {
             "type": "file",
@@ -597,12 +597,6 @@
         },
         {
             "type": "file",
-            "name": "img/logo/Citro.jpg",
-            "size": 299921,
-            "hash": "03a5170cb0882990584fb4e7a778cf0b570c75510733cb18ee3119c93a608f7f"
-        },
-        {
-            "type": "file",
             "name": "img/logo/Mediathèque Grand Dole.png",
             "size": 8960,
             "hash": "47fd3547e09f4e97786c0fb64962b5c2cc5b3266b31b76af4ab596e397d7eeb7"
@@ -612,6 +606,12 @@
             "name": "img/logo/MjcPalente.jpg",
             "size": 66750,
             "hash": "61bcbd3465169620621a7cd315b4ee8ddd3cd2bcae0b541d0238297913fedefb"
+        },
+        {
+            "type": "file",
+            "name": "img/logo/Citro.jpg",
+            "size": 299921,
+            "hash": "03a5170cb0882990584fb4e7a778cf0b570c75510733cb18ee3119c93a608f7f"
         },
         {
             "type": "file",
