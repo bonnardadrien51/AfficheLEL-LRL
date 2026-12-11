@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1796935474269,
+    "generatedTime": 1797025894811,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 6903,
-            "hash": "4d59a4100907fc6fc402042a3b63ec8f4654b5b62bfec025bf65e9db7694a6a8"
+            "hash": "87813e6b5aaeb09138a3cd271a7d24b8eca7bc46005dfe22f3272d2d8db84ca8"
         },
         {
             "type": "file",
@@ -55,12 +55,6 @@
         },
         {
             "type": "file",
-            "name": "evenements.php",
-            "size": 1567,
-            "hash": "4426e3126b1ff88e57219cc411a8906fbd6590b111457ea67ffdb0c7551fd432"
-        },
-        {
-            "type": "file",
             "name": "generateur.js",
             "size": 26277,
             "hash": "0f4050de434fe25d93c84a5ed8addc2fff721401846bec2bb407045c040b4491"
@@ -79,9 +73,15 @@
         },
         {
             "type": "file",
+            "name": "evenements.php",
+            "size": 1567,
+            "hash": "4426e3126b1ff88e57219cc411a8906fbd6590b111457ea67ffdb0c7551fd432"
+        },
+        {
+            "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "6e741feeefe1627ee7c951d09f4dac59879f7b5f90764a8cb83b5da15ab94b90"
+            "hash": "01b266eba88a9f5a22362113735bd7106c8b057f3193466c1e7a6054d22237b5"
         },
         {
             "type": "file",
@@ -121,7 +121,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "d2ae3366f957f104594cfab689031e6bb5d942109ed37e0e6156d8571ce55949"
+            "hash": "52bc129e80a7da11a3fde7ef967ec4edd2d989e6ed7c223f9894dead306e6c07"
         },
         {
             "type": "file",
@@ -173,12 +173,6 @@
         },
         {
             "type": "file",
-            "name": "communication/generiques.json",
-            "size": 6108,
-            "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
-        },
-        {
-            "type": "file",
             "name": "communication/generiques.php",
             "size": 12365,
             "hash": "f979cd41edbde3a20173478578ae6a4242a40fc4379e5ec412dc4bc7cb633dba"
@@ -188,6 +182,12 @@
             "name": "communication/mails.json",
             "size": 18625,
             "hash": "eb5e3daabb5cf1632d13224be37987f19de4d608ca39f1d239ca486ba5917617"
+        },
+        {
+            "type": "file",
+            "name": "communication/generiques.json",
+            "size": 6108,
+            "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
         },
         {
             "type": "file",
