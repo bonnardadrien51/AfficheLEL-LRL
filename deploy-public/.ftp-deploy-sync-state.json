@@ -1,7 +1,7 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797025890918,
+    "generatedTime": 1797107644211,
     "data": [
         {
             "type": "file",
@@ -126,8 +126,8 @@
         {
             "type": "file",
             "name": "agenda.json",
-            "size": 184250,
-            "hash": "49ac537f6505e0fcb371b1491e823c32fb1176e81e6374206bc1a19836deff20"
+            "size": 179835,
+            "hash": "38e424cb1f1f62c698e8f419ba278dc83cb4e8b422f4e75eb0a2bc8ba73d0d7c"
         },
         {
             "type": "file",
@@ -267,10 +267,6 @@
         },
         {
             "type": "folder",
-            "name": "img/evenements"
-        },
-        {
-            "type": "folder",
             "name": "img/categories"
         },
         {
@@ -278,6 +274,10 @@
             "name": "img/embleme - bleu.svg",
             "size": 2593,
             "hash": "ff352554bf4c55a9ab3288aaf1e725104be1b0899c7910720bbf4426b71ed17d"
+        },
+        {
+            "type": "folder",
+            "name": "img/evenements"
         },
         {
             "type": "folder",
@@ -321,36 +321,6 @@
         },
         {
             "type": "file",
-            "name": "img/evenements/20260522_155611.jpg",
-            "size": 1219180,
-            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
-            "size": 2200346,
-            "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/image0.png",
-            "size": 2178064,
-            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/img_3093-jpeg.jpg",
-            "size": 392761,
-            "hash": "bb525eea397d1e74527abca87da56e47433edd93815c2debe9cc9eb2926f21c6"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/scan-n-grave-ton-bouchon-de-vin.png",
-            "size": 2168514,
-            "hash": "2bb025bc4f2ee4e38f0c76771cb1c61898efad32edd42c6d00434a72c31d5bf0"
-        },
-        {
-            "type": "file",
             "name": "img/categories/LELanimation.svg",
             "size": 2243,
             "hash": "01e525d568abc956d36ccdc7ee263e4910385ac2d3dad115ba1d48c335ea0b97"
@@ -381,6 +351,36 @@
         },
         {
             "type": "file",
+            "name": "img/evenements/20260522_155611.jpg",
+            "size": 1219180,
+            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+            "size": 2200346,
+            "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/image0.png",
+            "size": 2178064,
+            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/img_3093-jpeg.jpg",
+            "size": 392761,
+            "hash": "bb525eea397d1e74527abca87da56e47433edd93815c2debe9cc9eb2926f21c6"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/scan-n-grave-ton-bouchon-de-vin.png",
+            "size": 2168514,
+            "hash": "2bb025bc4f2ee4e38f0c76771cb1c61898efad32edd42c6d00434a72c31d5bf0"
+        },
+        {
+            "type": "file",
             "name": "img/imageEvent/0. Mon atelier gravure.png",
             "size": 1926034,
             "hash": "1aec38ce7e6ff6874e5db6f6693e1ceed944379f77e55be180900b12f1ffe233"
@@ -399,15 +399,15 @@
         },
         {
             "type": "file",
-            "name": "img/imageEvent/3. Mon atelier gravure Etape 1 Choix.png",
-            "size": 1902331,
-            "hash": "37087b062bdba0fe585bae4c77464ecee894ceb0ce1329af870b6cc5361db02a"
-        },
-        {
-            "type": "file",
             "name": "img/imageEvent/4. Mon atelier gravure Etape 1 Choix.png",
             "size": 1996587,
             "hash": "56369b6ae729727080dda35f436da917d5d8a97e96e0517e99baf8c4938eda39"
+        },
+        {
+            "type": "file",
+            "name": "img/imageEvent/3. Mon atelier gravure Etape 1 Choix.png",
+            "size": 1902331,
+            "hash": "37087b062bdba0fe585bae4c77464ecee894ceb0ce1329af870b6cc5361db02a"
         },
         {
             "type": "file",

@@ -1,56 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:51:30.401Z",
+  "generated_at": "2026-12-12T20:34:03.916Z",
   "events": [
-    {
-      "uid": "6t7k27k8hq6btg2cpa8ssa50ae@google.com",
-      "title": "Atelier créatif de Noël",
-      "start": "2026-12-12T13:00:00.000Z",
-      "end": "2026-12-12T15:30:00.000Z",
-      "location": "La Citronnade, 19 Rue Ronchaux, 25000 Besançon, France",
-      "description": "{<br>  \"titre\": \"Ateliers créatifs\",<br>  \"sous_titre\": \"A la citronnade - Besançon\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"15€ (ou 10€ avec coupon CAJ)\",<br>  \"inscription\": \"Réservation obligatoire\",<br>  \"lien_inscription\": \"<a href=\"https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique\">https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique</a>\",<br>  \"statut\": \"\",<br>  \"lieu\": \"La citronnade, rue Ronchaux, Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
-      "campaign": {
-        "titre": "Ateliers créatifs",
-        "sous_titre": "A la citronnade - Besançon",
-        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
-        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
-        "logo_fond": "",
-        "fond": "",
-        "tarif": "15€ (ou 10€ avec coupon CAJ)",
-        "inscription": "Réservation obligatoire",
-        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique",
-        "statut": "",
-        "lieu": "La citronnade, rue Ronchaux, Besançon",
-        "affichage_lieu": "3"
-      },
-      "calendar": "Animation",
-      "icon": "LELanimation.svg",
-      "color": "#F29A63"
-    },
-    {
-      "uid": "2n36a9rabuikdifmkd4srqbg0c@google.com",
-      "title": "Démonstration découpe laser xTool",
-      "start": "2026-12-12T15:30:00.000Z",
-      "end": "2026-12-12T16:30:00.000Z",
-      "location": "",
-      "description": "{<br>  \"titre\": \"Démonstration découpe laser xTool\",<br>  \"sous_titre\": \"A la citronnade - Besançon\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"15€ (ou 10€ avec coupon CAJ)\",<br>  \"inscription\": \"Réservation sur place et en ligne\",<br>  \"lien_inscription\": \"<a href=\"https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique\">https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique</a>\",<br>  \"statut\": \"\",<br>  \"lieu\": \"La citronnade, rue Ronchaux, Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
-      "campaign": {
-        "titre": "Démonstration découpe laser xTool",
-        "sous_titre": "A la citronnade - Besançon",
-        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
-        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
-        "logo_fond": "",
-        "fond": "",
-        "tarif": "15€ (ou 10€ avec coupon CAJ)",
-        "inscription": "Réservation sur place et en ligne",
-        "lien_inscription": "https://booking.myrezapp.com/fr/online/booking/minisite/19095/letabli-ludique",
-        "statut": "",
-        "lieu": "La citronnade, rue Ronchaux, Besançon",
-        "affichage_lieu": "3"
-      },
-      "calendar": "Animation",
-      "icon": "LELanimation.svg",
-      "color": "#F29A63"
-    },
     {
       "uid": "104goavemo2t5kdejfvoa522vj@google.com",
       "title": "Personnalisation sur place avec xTool F2 Ultra UV",
