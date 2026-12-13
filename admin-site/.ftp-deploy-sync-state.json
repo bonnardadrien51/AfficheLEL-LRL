@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797107649680,
+    "generatedTime": 1797191411317,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 6903,
-            "hash": "2177671e20b3a0b123d3a8ff6cf3445febd60760ba7a9d5d8d89363db8da92d1"
+            "hash": "fb682938b06b9a0d911d9f18ec1512a30ac354d0627acd96e8eddfa8edbce7ab"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "035ff5b227a64a84e70cefe7e13c06b5b20dabbca88574ad79eddc4cfb9551cc"
+            "hash": "0df2585427ba4ef3db4997600864743ae6d9d2a5f48c60f743ff54600345b7d3"
         },
         {
             "type": "file",
@@ -121,7 +121,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "5260d05c18f844aa816110026040c3c9b02823e2266f8035f7475a761bd9b7d1"
+            "hash": "10ce40114af564a0f0882cce4575a1788206da067918d8793d0586f81661b345"
         },
         {
             "type": "file",
@@ -185,15 +185,15 @@
         },
         {
             "type": "file",
-            "name": "communication/mails.php",
-            "size": 23022,
-            "hash": "d8922a1b4a807a3462085f412cda5c52418b01fe06b9dd4f69a748446c32bbd8"
-        },
-        {
-            "type": "file",
             "name": "communication/mails.json",
             "size": 18625,
             "hash": "eb5e3daabb5cf1632d13224be37987f19de4d608ca39f1d239ca486ba5917617"
+        },
+        {
+            "type": "file",
+            "name": "communication/mails.php",
+            "size": 23022,
+            "hash": "d8922a1b4a807a3462085f412cda5c52418b01fe06b9dd4f69a748446c32bbd8"
         },
         {
             "type": "file",
