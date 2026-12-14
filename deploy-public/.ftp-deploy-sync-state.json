@@ -1,7 +1,7 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797246441158,
+    "generatedTime": 1797246777331,
     "data": [
         {
             "type": "file",
@@ -126,8 +126,8 @@
         {
             "type": "file",
             "name": "agenda.json",
-            "size": 179946,
-            "hash": "14e1cd3d0ba5b3470e4bfa1e1b2b82533a2612fbce13998da44fcaba41da261c"
+            "size": 181056,
+            "hash": "68f4e36dce33239089607e401f7f32cddcae97214ddf3533b076e3d42a1696b0"
         },
         {
             "type": "file",
@@ -277,6 +277,10 @@
         },
         {
             "type": "folder",
+            "name": "img/evenements"
+        },
+        {
+            "type": "folder",
             "name": "img/imageEvent"
         },
         {
@@ -284,18 +288,8 @@
             "name": "img/jeux"
         },
         {
-            "type": "file",
-            "name": "img/logo-etabli.svg",
-            "size": 44205,
-            "hash": "37a52e4d659a3c0a145ff0b057b0ded20ab2d0e7b63d9d0588ac726a7d2474d7"
-        },
-        {
             "type": "folder",
             "name": "img/logo"
-        },
-        {
-            "type": "folder",
-            "name": "img/evenements"
         },
         {
             "type": "file",
@@ -312,6 +306,12 @@
             "name": "img/principal - couleurs.svg",
             "size": 33806,
             "hash": "986c57c5f2b6416964253c902ab1f1e635e55ae55f33fdd0b7bf4a503c421ce4"
+        },
+        {
+            "type": "file",
+            "name": "img/logo-etabli.svg",
+            "size": 44205,
+            "hash": "37a52e4d659a3c0a145ff0b057b0ded20ab2d0e7b63d9d0588ac726a7d2474d7"
         },
         {
             "type": "file",
@@ -333,9 +333,9 @@
         },
         {
             "type": "file",
-            "name": "img/categories/LRLadherent.svg",
-            "size": 627633,
-            "hash": "7cf63f473edfb4131ad57fd4e2d2bf6c6d02bc90ca961933e54b1553efc21b7d"
+            "name": "img/categories/LELpartenaire.svg",
+            "size": 2244,
+            "hash": "fca92fdb90a7bfe1ccbc38134bca1bd31bd1add2d57395cbea3980cd20ae781f"
         },
         {
             "type": "file",
@@ -345,9 +345,39 @@
         },
         {
             "type": "file",
-            "name": "img/categories/LELpartenaire.svg",
-            "size": 2244,
-            "hash": "fca92fdb90a7bfe1ccbc38134bca1bd31bd1add2d57395cbea3980cd20ae781f"
+            "name": "img/categories/LRLadherent.svg",
+            "size": 627633,
+            "hash": "7cf63f473edfb4131ad57fd4e2d2bf6c6d02bc90ca961933e54b1553efc21b7d"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/20260522_155611.jpg",
+            "size": 1219180,
+            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
+            "size": 2200346,
+            "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/image0.png",
+            "size": 2178064,
+            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/img_3093-jpeg.jpg",
+            "size": 392761,
+            "hash": "bb525eea397d1e74527abca87da56e47433edd93815c2debe9cc9eb2926f21c6"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/scan-n-grave-ton-bouchon-de-vin.png",
+            "size": 2168514,
+            "hash": "2bb025bc4f2ee4e38f0c76771cb1c61898efad32edd42c6d00434a72c31d5bf0"
         },
         {
             "type": "file",
@@ -375,27 +405,27 @@
         },
         {
             "type": "file",
-            "name": "img/imageEvent/4. Mon atelier gravure Etape 1 Choix.png",
-            "size": 1996587,
-            "hash": "56369b6ae729727080dda35f436da917d5d8a97e96e0517e99baf8c4938eda39"
-        },
-        {
-            "type": "file",
             "name": "img/imageEvent/5. Mon atelier gravure Etape 1 Choix.png",
             "size": 2072240,
             "hash": "0b6f432786d95b73af3a98992375566a189de29f97abcba868c01e1dfdd7921d"
         },
         {
             "type": "file",
-            "name": "img/imageEvent/EscapeGame.webp",
-            "size": 116618,
-            "hash": "868d6ca1f4212be255af7734805131c5fe0a6ce3880c4fc51043c49461a625c8"
+            "name": "img/imageEvent/4. Mon atelier gravure Etape 1 Choix.png",
+            "size": 1996587,
+            "hash": "56369b6ae729727080dda35f436da917d5d8a97e96e0517e99baf8c4938eda39"
         },
         {
             "type": "file",
             "name": "img/imageEvent/Fabrique ta boule de Noël facon Scan N' Grave.png",
             "size": 2199944,
             "hash": "a3de8afde42801f45a8619a43f3f0e54701cd86023f6b102998c082ca94c3e51"
+        },
+        {
+            "type": "file",
+            "name": "img/imageEvent/EscapeGame.webp",
+            "size": 116618,
+            "hash": "868d6ca1f4212be255af7734805131c5fe0a6ce3880c4fc51043c49461a625c8"
         },
         {
             "type": "file",
@@ -591,45 +621,15 @@
         },
         {
             "type": "file",
-            "name": "img/logo/images.jpg",
-            "size": 28236,
-            "hash": "6af134b3730109b327255eb386a9be54af83a403393a5b87534a3de9a19abbea"
-        },
-        {
-            "type": "file",
             "name": "img/logo/StudioChouette.png",
             "size": 9325,
             "hash": "097d7f671ad73a11df1c1f0e881cb1ff12f269a8f93b9f0a51ca61906a6b2fa4"
         },
         {
             "type": "file",
-            "name": "img/evenements/20260522_155611.jpg",
-            "size": 1219180,
-            "hash": "0ff8bf8c72a8591b0931ede47f09e7e292ed5ebdad70c2b9679747972cc1316e"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
-            "size": 2200346,
-            "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/image0.png",
-            "size": 2178064,
-            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/img_3093-jpeg.jpg",
-            "size": 392761,
-            "hash": "bb525eea397d1e74527abca87da56e47433edd93815c2debe9cc9eb2926f21c6"
-        },
-        {
-            "type": "file",
-            "name": "img/evenements/scan-n-grave-ton-bouchon-de-vin.png",
-            "size": 2168514,
-            "hash": "2bb025bc4f2ee4e38f0c76771cb1c61898efad32edd42c6d00434a72c31d5bf0"
+            "name": "img/logo/images.jpg",
+            "size": 28236,
+            "hash": "6af134b3730109b327255eb386a9be54af83a403393a5b87534a3de9a19abbea"
         },
         {
             "type": "file",
