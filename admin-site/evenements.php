@@ -9,7 +9,7 @@ if (empty($_SESSION['admin_authenticated'])) { header('Location: index.php'); ex
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
-<title>Administration - Événements</title><link rel="stylesheet" href="admin.css">
+<title>Administration - Événements</title><link rel="stylesheet" href="admin.css?v=20261215-1">
 </head>
 <body>
 <div id="tokenBar">
@@ -23,5 +23,5 @@ Les modifications sont enregistrées dans <strong>status-overrides.json</strong>
 <div id="filters"><input id="searchInput" type="search" placeholder="Rechercher un événement...">
 <select id="labelFilter"><option value="">Tous les calendriers</option></select></div>
 <div id="bulkTools" class="bulkTools"><div class="bulkSelection"><button type="button" id="selectVisible">☑ Sélectionner les événements affichés</button><button type="button" id="clearSelection" class="secondaryBulk">Tout désélectionner</button><span id="selectionCount">0 événement sélectionné</span></div><button type="button" id="downloadZip" disabled>⬇ Télécharger les affiches (.ZIP)</button><div id="zipMessage" role="status" aria-live="polite"></div></div><div id="eventList">Chargement des événements…</div>
-<script src="admin.js"></script>
+<script src="admin.js?v=20261215-1"></script>
 </body></html>
