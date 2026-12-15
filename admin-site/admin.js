@@ -256,6 +256,15 @@ function createCommunicationSection(event, card){
     return section;
 }
 
+function eventSelectionKey(event){ return event.uid || ((event.start || '') + '|' + (event.title || '') + '|' + (event.location || '')); }
+function updateSelectionUI(){
+    const count = selectedEventIds.size;
+    const label = document.getElementById('selectionCount');
+    const button = document.getElementById('downloadZip');
+    if(label) label.textContent = count + ' événement' + (count > 1 ? 's' : '') + ' sélectionné' + (count > 1 ? 's' : '');
+    if(button) button.disabled = count === 0;
+}
+
 function createEventCard(event, overrides){
     const card = document.createElement("div");
     card.className = "eventCard";
@@ -265,6 +274,22 @@ function createEventCard(event, overrides){
 
     const header = document.createElement("div");
     header.className = "eventHeader";
+
+    const selectLabel = document.createElement('label');
+    selectLabel.className = 'eventSelectLabel';
+    selectLabel.title = 'Sélectionner cet événement pour le téléchargement groupé';
+    const selectBox = document.createElement('input');
+    selectBox.type = 'checkbox';
+    selectBox.className = 'eventSelect';
+    selectBox.checked = selectedEventIds.has(eventSelectionKey(event));
+    selectBox.setAttribute('aria-label', 'Sélectionner ' + (event.title || 'cet événement'));
+    selectBox.addEventListener('change', () => {
+        const key = eventSelectionKey(event);
+        if(selectBox.checked) selectedEventIds.add(key); else selectedEventIds.delete(key);
+        updateSelectionUI();
+    });
+    selectLabel.appendChild(selectBox);
+    header.appendChild(selectLabel);
 
     if(event.icon){
         const icon = document.createElement("img");
@@ -334,6 +359,8 @@ function createEventCard(event, overrides){
 }
 
 let allEvents = [];
+let visibleEvents = [];
+const selectedEventIds = new Set();
 let overridesContent = {};
 let communicationContent = {};
 
@@ -400,6 +427,7 @@ function renderEvents(){
         return matchSearch && matchLabel;
     });
 
+    visibleEvents = filtered;
     list.innerHTML = "";
     if(!filtered.length){
         list.innerHTML = `<div class="emptyMessage">Aucun événement ne correspond aux critères.</div>`;
@@ -407,7 +435,29 @@ function renderEvents(){
     }
 
     filtered.forEach(event => list.appendChild(createEventCard(event, overridesContent)));
+    updateSelectionUI();
 }
+
+document.getElementById('selectVisible').addEventListener('click', () => { visibleEvents.forEach(event => selectedEventIds.add(eventSelectionKey(event))); renderEvents(); });
+document.getElementById('clearSelection').addEventListener('click', () => { selectedEventIds.clear(); renderEvents(); });
+document.getElementById('downloadZip').addEventListener('click', async () => {
+    const selected = allEvents.filter(event => selectedEventIds.has(eventSelectionKey(event)));
+    if(!selected.length) return;
+    const button = document.getElementById('downloadZip');
+    const message = document.getElementById('zipMessage');
+    button.disabled = true; button.textContent = 'Préparation du ZIP…';
+    message.textContent = 'Téléchargement des affiches en cours. Cela peut prendre quelques instants.'; message.className = '';
+    try {
+        const response = await fetch('telecharger-affiches.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({events:selected.map(event => ({title:event.title || 'Evenement', start:event.start || '', image:(event.campaign && event.campaign.image) || ''}))})});
+        if(!response.ok) { let reason = 'Erreur lors de la création du ZIP (HTTP ' + response.status + ').'; try { const data = await response.json(); if(data.error) reason = data.error; } catch(_) {} throw new Error(reason); }
+        const blob = await response.blob(); const url = URL.createObjectURL(blob);
+        const link = document.createElement('a'); link.href = url; link.download = 'affiches-evenements.zip'; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+        const skipped = Number(response.headers.get('X-Affiches-Skipped') || 0);
+        message.textContent = skipped ? 'ZIP téléchargé. ' + skipped + ' événement(s) sans affiche ou dont l’image n’a pas pu être récupérée.' : 'ZIP téléchargé avec succès ✓';
+        message.className = 'zipSuccess';
+    } catch(error) { console.error(error); message.textContent = error.message || 'Impossible de préparer le ZIP.'; message.className = 'zipError'; }
+    finally { button.textContent = '⬇ Télécharger les affiches (.ZIP)'; updateSelectionUI(); }
+});
 
 document.getElementById("searchInput").addEventListener("input", renderEvents);
 document.getElementById("labelFilter").addEventListener("change", renderEvents);
