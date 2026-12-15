@@ -172,3 +172,18 @@ h1 { font-size:30px; margin-bottom:8px; }
     .eventHeader { flex-direction:column; }
     .communicationControls { align-items:flex-start; flex-direction:column; }
 }
+
+/* Sélection multiple et téléchargement groupé */
+.bulkTools{background:#141c40;border-radius:12px;padding:14px;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bulkSelection{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.bulkTools button{border:0;border-radius:9px;padding:10px 15px;background:#2e5cf0;color:#fff;font-family:inherit;font-weight:700;cursor:pointer}
+.bulkTools button.secondaryBulk{background:#3a4066}
+.bulkTools button:disabled{opacity:.45;cursor:not-allowed}
+#selectionCount{color:#cbd1e6;font-size:14px}
+#zipMessage{flex-basis:100%;font-size:14px;color:#cbd1e6}
+#zipMessage.zipSuccess{color:#8ee6ae}
+#zipMessage.zipError{color:#ff8080}
+.eventSelectLabel{display:flex;align-items:center;padding:3px 6px 3px 0;cursor:pointer}
+.eventSelect{width:21px;height:21px;accent-color:#6f91ff;cursor:pointer}
+.eventHeader{align-items:center}
+@media(max-width:700px){.bulkTools{align-items:stretch}.bulkTools>button{width:100%}.bulkSelection{width:100%}.bulkSelection button{flex:1}}
