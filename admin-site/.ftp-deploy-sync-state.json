@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797286500035,
+    "generatedTime": 1797331436450,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 6903,
-            "hash": "74f7d432e52abf23ebfe810fcb787cf856496479ca4ff6f3a66dcead9d86624b"
+            "hash": "c1f6fe40e82b553a3e9a630263217e1711767572a17ea2081645c6ec009c3e2f"
         },
         {
             "type": "file",
@@ -24,14 +24,14 @@
         {
             "type": "file",
             "name": "admin.css",
-            "size": 4723,
-            "hash": "43b170af2b521d9cf195237ab557feb2f36fe672aa67cedbbc18499e8e004597"
+            "size": 5785,
+            "hash": "1489012388fed1980081af2380f021783403a9d9a866f845b4eff15a4ae38e45"
         },
         {
             "type": "file",
             "name": "admin.js",
-            "size": 15248,
-            "hash": "4cc2964af006873338699710b3eb56d6ac480435e2f5ed23e4c3c746d97fb6ea"
+            "size": 18884,
+            "hash": "73c2ae5ca3a8fa27c969c225bf75198c4481844323dd0cd1504d5b58a88c203f"
         },
         {
             "type": "file",
@@ -56,8 +56,8 @@
         {
             "type": "file",
             "name": "evenements.php",
-            "size": 1567,
-            "hash": "4426e3126b1ff88e57219cc411a8906fbd6590b111457ea67ffdb0c7551fd432"
+            "size": 2072,
+            "hash": "2a4b047889c35a397f952b253b86ed5698be3afc9d7cbd09582d7e0ac42c50ab"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "a198cec7ef36dfdb41aa81002b83be2abfddb47a324221e228da3161156462e0"
+            "hash": "95cab97267c6babaeb8c3e1dadeae17e1a92894ea99b9cda22fa71c7f813fdcf"
         },
         {
             "type": "file",
@@ -100,6 +100,12 @@
             "name": "status-overrides.json",
             "size": 3,
             "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        },
+        {
+            "type": "file",
+            "name": "telecharger-affiches.php",
+            "size": 5045,
+            "hash": "fd7e58a3e5b6bda6090be9643c2ea15feea43fd54c12d8ef5a26b6ca1337df47"
         },
         {
             "type": "folder",
@@ -121,7 +127,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "69711a3974fc58aea9848b555a9cdcfcd843266126ac9488a07189b964e5bffe"
+            "hash": "f15ab358cdd23e2445546607e8807fa871fe8b79ab066140afa5a5dc5c2001a3"
         },
         {
             "type": "file",
