@@ -22,6 +22,6 @@ if (empty($_SESSION['admin_authenticated'])) { header('Location: index.php'); ex
 Les modifications sont enregistrées dans <strong>status-overrides.json</strong> et ne modifient pas votre calendrier Google.</p>
 <div id="filters"><input id="searchInput" type="search" placeholder="Rechercher un événement...">
 <select id="labelFilter"><option value="">Tous les calendriers</option></select></div>
-<div id="eventList">Chargement des événements…</div>
+<div id="bulkTools" class="bulkTools"><div class="bulkSelection"><button type="button" id="selectVisible">☑ Sélectionner les événements affichés</button><button type="button" id="clearSelection" class="secondaryBulk">Tout désélectionner</button><span id="selectionCount">0 événement sélectionné</span></div><button type="button" id="downloadZip" disabled>⬇ Télécharger les affiches (.ZIP)</button><div id="zipMessage" role="status" aria-live="polite"></div></div><div id="eventList">Chargement des événements…</div>
 <script src="admin.js"></script>
 </body></html>
