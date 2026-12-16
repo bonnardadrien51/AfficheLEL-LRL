@@ -1,7 +1,7 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797331432732,
+    "generatedTime": 1797382817422,
     "data": [
         {
             "type": "file",
@@ -126,8 +126,8 @@
         {
             "type": "file",
             "name": "agenda.json",
-            "size": 181056,
-            "hash": "b4b64267b71a5f9e9754af9508625aebbbf0a87c49228664a77c5f3d4b969e24"
+            "size": 181005,
+            "hash": "a4ed7aef3d162d1b19e04e5ed3a9fdd9a1c500bdaf23bfdeea25fef6148fa9c5"
         },
         {
             "type": "file",
@@ -260,10 +260,6 @@
             "hash": "caa0555b29896a20dcd044423d459ddbeec2579548974ac43dcaad44a61c3b52"
         },
         {
-            "type": "folder",
-            "name": "img/categories"
-        },
-        {
             "type": "file",
             "name": "img/bleu.png",
             "size": 49710,
@@ -274,6 +270,10 @@
             "name": "img/embleme - bleu.svg",
             "size": 2593,
             "hash": "ff352554bf4c55a9ab3288aaf1e725104be1b0899c7910720bbf4426b71ed17d"
+        },
+        {
+            "type": "folder",
+            "name": "img/categories"
         },
         {
             "type": "folder",
@@ -429,15 +429,15 @@
         },
         {
             "type": "file",
-            "name": "img/imageEvent/Fabrique ta boule de Noël.png",
-            "size": 2328002,
-            "hash": "50b3d9d738605599c5d00e270128cf904d63af27adaae70778ed42d9e636067c"
-        },
-        {
-            "type": "file",
             "name": "img/imageEvent/LivingForest.jpg",
             "size": 881449,
             "hash": "272f83beba92a6cff295e3272235fce6f732fb859574cf9a9b9d67bf582c35cd"
+        },
+        {
+            "type": "file",
+            "name": "img/imageEvent/Fabrique ta boule de Noël.png",
+            "size": 2328002,
+            "hash": "50b3d9d738605599c5d00e270128cf904d63af27adaae70778ed42d9e636067c"
         },
         {
             "type": "file",
@@ -633,15 +633,15 @@
         },
         {
             "type": "file",
-            "name": "img/logos/images-1.jpg",
-            "size": 8392,
-            "hash": "7721fadc4a5f7b5c84967fcb160185a24847173849745ed39abbcebc1e78fac4"
-        },
-        {
-            "type": "file",
             "name": "img/logos/livres-dans-la-boucle.jpg",
             "size": 493440,
             "hash": "d783dc8d15edd04f6bca57fb2a3693acf055bdde74b2c6aad4e046c49c2421a3"
+        },
+        {
+            "type": "file",
+            "name": "img/logos/images-1.jpg",
+            "size": 8392,
+            "hash": "7721fadc4a5f7b5c84967fcb160185a24847173849745ed39abbcebc1e78fac4"
         },
         {
             "type": "file",

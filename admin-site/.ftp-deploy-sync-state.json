@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797331436450,
+    "generatedTime": 1797382823431,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
-            "size": 6903,
-            "hash": "c1f6fe40e82b553a3e9a630263217e1711767572a17ea2081645c6ec009c3e2f"
+            "size": 7113,
+            "hash": "1d2a3b52353954a74043536bc620903b6231c5f4b9ca36322d228a768b7e4a87"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "95cab97267c6babaeb8c3e1dadeae17e1a92894ea99b9cda22fa71c7f813fdcf"
+            "hash": "5d999105b170bd3d261c9ba1f85a8918b61160deb4fd250f1c3ffa105f535dd9"
         },
         {
             "type": "file",
@@ -127,7 +127,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "f15ab358cdd23e2445546607e8807fa871fe8b79ab066140afa5a5dc5c2001a3"
+            "hash": "4b30cae477a12d7ca4b1f59696fd1dbd04977edab2607a14961bd923e29585db"
         },
         {
             "type": "file",

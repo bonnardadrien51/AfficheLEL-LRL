@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:43:52.435Z",
+  "generated_at": "2026-12-16T01:00:17.054Z",
   "events": [
-    {
-      "uid": "104goavemo2t5kdejfvoa522vj@google.com",
-      "title": "Personnalisation sur place avec xTool F2 Ultra UV",
-      "start": "2026-12-15T10:00:00.000Z",
-      "end": "2026-12-15T17:30:00.000Z",
-      "location": "85 Rue de Dole, 25000 Besançon",
-      "description": "{<br>  \"titre\": \"Personnalisation de gravure laser\",<br>  \"sous_titre\": \"avec découpe laser xTool\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png</a>\",<br>  \"logo\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg</a>\",<br>  \"logo_fond\": \"\",<br>  \"fond\": \"\",<br>  \"tarif\": \"\",<br>  \"inscription\": \"\",<br>  \"lien_inscription\": \"\",<br>  \"statut\": \"\",<br>  \"lieu\": \"85 Rue de Dole, 25000 Besançon\",<br>  \"affichage_lieu\": \"3\"<br>}",
-      "campaign": {
-        "titre": "Personnalisation de gravure laser",
-        "sous_titre": "avec découpe laser xTool",
-        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
-        "logo": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/logo/Citro.jpg",
-        "logo_fond": "",
-        "fond": "",
-        "tarif": "",
-        "inscription": "",
-        "lien_inscription": "",
-        "statut": "",
-        "lieu": "85 Rue de Dole, 25000 Besançon",
-        "affichage_lieu": "3"
-      },
-      "calendar": "Animation",
-      "icon": "LELanimation.svg",
-      "color": "#F29A63"
-    },
     {
       "uid": "7s0jqjfps86kkqg6ur69vv8kq7@google.com",
       "title": "Les soirées jeux - Avanne",
@@ -107,6 +82,31 @@
         "lien_inscription": "",
         "statut": "",
         "lieu": "Maison Saint-Vincent - Proche studio photo d'Avanne",
+        "affichage_lieu": "3"
+      },
+      "calendar": "Soirée adhérents",
+      "icon": "LRLadherent.svg",
+      "color": "#F6D67A"
+    },
+    {
+      "uid": "3fhmih6ksem2r0dt8mtfnqqv61@google.com",
+      "title": "Interlud ",
+      "start": "2027-01-29T13:00:00.000Z",
+      "end": "2027-01-29T22:00:00.000Z",
+      "location": "Maison de Quartier Grette-Butte Besançon, 31 Bis Rue du Général Brulard, 25000 Besançon, France",
+      "description": "{<br>  \"titre\": \"Interlud - Doubs You Play\",<br>  \"sous_titre\": \"\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg\" target=\"_blank\"><u>https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg</u></a>\",<br>  \"logo\": \"<a href=\"https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png\" target=\"_blank\"><u>https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png</u></a>\",<br>  \"logo_fond\": \"#ffffff\",<br>  \"fond\": \"\",<br>  \"tarif\": \"Soirée adhérents (solo 10€/an ; famille 25€/an)\",<br>  \"inscription\": \"sur Whatsapp\",<br>  \"lien_inscription\": \"\",<br>  \"statut\": \"\",<br>  \"lieu\": \"\",<br>  \"affichage_lieu\": \"3\"<br>}",
+      "campaign": {
+        "titre": "Interlud - Doubs You Play",
+        "sous_titre": "",
+        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg",
+        "logo": "https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png",
+        "logo_fond": "#ffffff",
+        "fond": "",
+        "tarif": "Soirée adhérents (solo 10€/an ; famille 25€/an)",
+        "inscription": "sur Whatsapp",
+        "lien_inscription": "",
+        "statut": "",
+        "lieu": "",
         "affichage_lieu": "3"
       },
       "calendar": "Soirée adhérents",
