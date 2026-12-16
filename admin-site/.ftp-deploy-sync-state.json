@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797382823431,
+    "generatedTime": 1797436490568,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "1d2a3b52353954a74043536bc620903b6231c5f4b9ca36322d228a768b7e4a87"
+            "hash": "0d867d1281eb53d5b93b77a4afb3bafd0df3555edd22359e6d5fd1750e23fd52"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "5d999105b170bd3d261c9ba1f85a8918b61160deb4fd250f1c3ffa105f535dd9"
+            "hash": "72b522767a5a1d22ea089654c0a0b50bcc72c7fc9dd546b631e2013a6d42d64e"
         },
         {
             "type": "file",
@@ -127,7 +127,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "4b30cae477a12d7ca4b1f59696fd1dbd04977edab2607a14961bd923e29585db"
+            "hash": "56d7339cb96b2346abca4a86d0ef87ebfdfeb67f15b5baa7111df5a1ff6036e4"
         },
         {
             "type": "file",
@@ -155,15 +155,15 @@
         },
         {
             "type": "file",
-            "name": "auth/guard.php",
-            "size": 181,
-            "hash": "d1d262eabfab114b56c3f4280b0e12c71270dbc84ae9f3a204efc499a7d125a7"
-        },
-        {
-            "type": "file",
             "name": "auth/logout.php",
             "size": 288,
             "hash": "14bff48ad0969d5b4467504a82b64e73445315ba702b8daf77f9e510f4ff34d4"
+        },
+        {
+            "type": "file",
+            "name": "auth/guard.php",
+            "size": 181,
+            "hash": "d1d262eabfab114b56c3f4280b0e12c71270dbc84ae9f3a204efc499a7d125a7"
         },
         {
             "type": "file",
