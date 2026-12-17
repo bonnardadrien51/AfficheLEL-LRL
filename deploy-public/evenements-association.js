@@ -1,177 +1,30 @@
-/* Liste des événements d'une association et liens vers les 3 formats d'affiche. */
-
-const DATA_URL = "agenda.json";
-
-const ASSOCIATIONS = {
-    lel: {
-        name: "L'établi ludique",
-        calendars: ["Partenaire", "Animation", "Marché / Expo"],
-        logo: "img/logo-etabli.svg",
-        className: "lel"
-    },
-    lrl: {
-        name: "Le Raffut Ludique",
-        calendars: ["Soirée au chapeau", "Soirée adhérents"],
-        logo: "img/logo-raffut.svg",
-        className: "lrl"
-    }
-};
-
-function escapeHtml(value) {
-    return String(value ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#039;");
+const DATA_URL="agenda.json";
+const ASSOCIATIONS={lel:{name:"L’établi ludique",calendars:["Partenaire","Animation","Marché / Expo"],logo:"img/logo-etabli.svg",color:"#7e9eea",className:"lel"},lrl:{name:"Le Raffut Ludique",calendars:["Soirée au chapeau","Soirée adhérents"],logo:"img/logo-raffut.svg",color:"#facb55",className:"lrl"}};
+let allEvents=[];
+function esc(v){return String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function dateFr(d){return d.toLocaleDateString("fr-FR",{weekday:"long",day:"2-digit",month:"long",year:"numeric"});}
+function hourFr(d){return d.getMinutes()===0?d.getHours()+"h":d.getHours()+"h"+String(d.getMinutes()).padStart(2,"0");}
+function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();}
+function assoc(e){return Object.values(ASSOCIATIONS).find(a=>a.calendars.includes(e.calendar))||ASSOCIATIONS.lel;}
+function place(e){const c=e.campaign||{},m=String(c.affichage_lieu||"3"),x=String(c.lieu||"").trim(),y=String(e.location||"").trim();if(m==="0")return "";if(m==="1")return x;if(m==="2")return y;if(!x)return y;if(!y)return x;const a=norm(x),b=norm(y);return a===b||a.includes(b)||b.includes(a)?(x.length>=y.length?x:y):x+" – "+y;}
+function poster(f,id){return f+"?id="+encodeURIComponent(id||"");}
+function renderEvent(e){
+ const a=assoc(e),c=e.campaign||{},s=new Date(e.start),z=e.end?new Date(e.end):null,t=String(c.titre||e.title||"Événement").trim(),sub=String(c.sous_titre||"").trim(),loc=place(e),st=String(c.statut||"").trim(),logo=String(c.logo||"").trim(),reg=String(c.lien_inscription||"").trim(),hasReg=/^https?:\/\//i.test(reg),photo=Boolean(String(c.image||"").trim()),buttons=new URLSearchParams(location.search).get("bouton")==="1";
+ const card=document.createElement("article");card.className="eventItem "+a.className+(photo?" has-photo":" no-photo");card.style.setProperty("--association-color",a.color);
+ const visual=photo?'<img class="eventImage" src="'+esc(c.image)+'" alt="" loading="lazy">':'<div class="eventImageEmpty"><img src="'+esc(a.logo)+'" alt="'+esc(a.name)+'"></div>';
+ let h='<div class="eventVisual">'+visual+'</div><div class="eventMain"><div class="eventAssociation">'+esc(a.name)+'</div><div class="eventDate">'+esc(dateFr(s))+'</div><h2>'+esc(t)+'</h2>';
+ if(sub)h+='<div class="eventSubtitle">'+esc(sub)+'</div>';
+ h+='<div class="eventMeta"><span>🕐 '+esc(hourFr(s))+(z?' – '+esc(hourFr(z)):'')+'</span>'+(loc?'<span>📍 '+esc(loc)+'</span>':'')+'</div>';
+ if(c.tarif)h+='<div class="eventInfo">💶 '+esc(c.tarif)+'</div>';if(c.inscription)h+='<div class="eventInfo">💬 '+esc(c.inscription)+'</div>';if(st)h+='<div class="eventStatus">'+esc(st)+'</div>';
+ if(hasReg)h+='<div class="posterButtons"><a class="posterBtn primary" href="'+esc(reg)+'" target="_blank" rel="noopener noreferrer">Réserver</a></div>';
+ if(buttons)h+='<div class="posterButtons"><a class="posterBtn primary" href="'+poster("affiche.html",e.uid)+'" target="_blank">🖥️ Affiche</a><a class="posterBtn" href="'+poster("affiche-carre-evenement.html",e.uid)+'" target="_blank">⬜ Carré Facebook</a><a class="posterBtn" href="'+poster("affiche-facebook-evenement.html",e.uid)+'" target="_blank">📘 Facebook</a></div>';
+ h+='</div>'+(logo?'<div class="eventSideLogo"><img src="'+esc(logo)+'" alt=""></div>':'');card.innerHTML=h;return card;
 }
-
-function formatDate(date) {
-    return date.toLocaleDateString("fr-FR", {
-        weekday: "long",
-        day: "2-digit",
-        month: "long",
-        year: "numeric"
-    });
+function applyFilter(f){
+ document.querySelectorAll(".agendaFilter").forEach(b=>{const on=b.dataset.filter===f;b.classList.toggle("active",on);b.setAttribute("aria-pressed",on?"true":"false");});
+ const list=document.getElementById("eventsList"),empty=document.getElementById("empty");list.replaceChildren();const rows=allEvents.filter(e=>f==="all"||assoc(e).className===f);rows.forEach(e=>list.appendChild(renderEvent(e)));
+ empty.style.display=rows.length?"none":"block";empty.textContent=f==="lel"?"Aucun événement à venir pour L’établi ludique.":f==="lrl"?"Aucun événement à venir pour Le Raffut Ludique.":"Aucun événement à venir pour les deux associations.";
+ document.getElementById("eventCount").textContent=rows.length+(rows.length>1?" événements à venir":" événement à venir");
 }
-
-function formatHour(date) {
-    const h = date.getHours();
-    const m = date.getMinutes();
-    return m === 0 ? `${h}h` : `${h}h${String(m).padStart(2, "0")}`;
-}
-
-function normalizeLocation(value) {
-    return String(value || "")
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .replace(/[–—-]/g, " ")
-        .replace(/[^a-z0-9]+/g, " ")
-        .replace(/\s+/g, " ")
-        .trim();
-}
-
-function displayLocation(event) {
-    const campaign = event.campaign || {};
-    const mode = String(campaign.affichage_lieu || "3");
-    const custom = String(campaign.lieu || "").trim();
-    const calendar = String(event.location || "").trim();
-
-    if (mode === "0") return "";
-    if (mode === "1") return custom;
-    if (mode === "2") return calendar;
-    if (!custom) return calendar;
-    if (!calendar) return custom;
-
-    const a = normalizeLocation(custom);
-    const b = normalizeLocation(calendar);
-    if (a === b || a.includes(b) || b.includes(a)) {
-        return custom.length >= calendar.length ? custom : calendar;
-    }
-
-    return `${custom} – ${calendar}`;
-}
-
-function getStatus(event) {
-    return String((event.campaign || {}).statut || "").trim();
-}
-
-function posterUrl(file, uid) {
-    return `${file}?id=${encodeURIComponent(uid)}`;
-}
-
-function renderEvent(event, association) {
-    const campaign = event.campaign || {};
-    const start = new Date(event.start);
-    const end = event.end ? new Date(event.end) : null;
-    const title = String(campaign.titre || event.title || "Événement").trim();
-    const subtitle = String(campaign.sous_titre || "").trim();
-    const location = displayLocation(event);
-    const status = getStatus(event);
-    const showButtons = new URLSearchParams(window.location.search).get("bouton") === "1";
-    const campaignLogo = String(campaign.logo || "").trim();
-    const registrationUrl = String(campaign.lien_inscription || "").trim();
-    const hasRegistration = /^https?:\/\//i.test(registrationUrl);
-
-    const card = document.createElement("article");
-    card.className = "eventItem";
-
-    const image = campaign.image
-        ? `<img class="eventImage" src="${escapeHtml(campaign.image)}" alt="">`
-        : `<div class="eventImage eventImageEmpty"><img src="${escapeHtml(association.logo)}" alt="${escapeHtml(association.name)}"></div>`;
-
-    card.innerHTML = `
-        <div class="eventVisual">${image}</div>
-        <div class="eventMain">
-            <div class="eventDate">${escapeHtml(formatDate(start))}</div>
-            <h2>${escapeHtml(title)}</h2>
-            ${subtitle ? `<div class="eventSubtitle">${escapeHtml(subtitle)}</div>` : ""}
-            <div class="eventMeta">
-                <span>🕐 ${escapeHtml(formatHour(start))}${end ? ` – ${escapeHtml(formatHour(end))}` : ""}</span>
-                ${location ? `<span>📍 ${escapeHtml(location)}</span>` : ""}
-            </div>
-            ${campaign.tarif ? `<div class="eventInfo">💶 ${escapeHtml(campaign.tarif)}</div>` : ""}
-            ${campaign.inscription ? `<div class="eventInfo">💬 ${escapeHtml(campaign.inscription)}</div>` : ""}
-            ${status ? `<div class="eventStatus">${escapeHtml(status)}</div>` : ""}
-            ${hasRegistration ? `<div class="posterButtons"><a class="posterBtn primary" href="${escapeHtml(registrationUrl)}" target="_blank" rel="noopener noreferrer">Réserver</a></div>` : ""}
-            ${showButtons ? `<div class="posterButtons">
-                <a class="posterBtn primary" href="${posterUrl("affiche.html", event.uid)}" target="_blank" rel="noopener">🖥️ Affiche</a>
-                <a class="posterBtn" href="${posterUrl("affiche-carre-evenement.html", event.uid)}" target="_blank" rel="noopener">⬜ Carré Facebook</a>
-                <a class="posterBtn" href="${posterUrl("affiche-facebook-evenement.html", event.uid)}" target="_blank" rel="noopener">📘 Facebook</a>
-            </div>` : ""}
-        </div>
-        ${campaignLogo ? `<div class="eventSideLogo"><img src="${escapeHtml(campaignLogo)}" alt=""></div>` : ""}
-    `;
-
-    return card;
-}
-
-async function loadAssociationEvents() {
-    const key = document.body.dataset.association || "lel";
-    const association = ASSOCIATIONS[key] || ASSOCIATIONS.lel;
-
-    document.title = `${association.name} — Événements`;
-    const name = document.getElementById("associationName");
-    const logo = document.getElementById("associationLogo");
-    const calendars = document.getElementById("calendarList");
-    if (name) name.textContent = association.name;
-    if (logo) {
-        logo.src = association.logo;
-        logo.alt = association.name;
-    }
-    if (calendars) calendars.textContent = association.calendars.join(" • ");
-
-    const list = document.getElementById("eventsList");
-    const loading = document.getElementById("loading");
-    const empty = document.getElementById("empty");
-    const error = document.getElementById("error");
-
-    try {
-        const response = await fetch(`${DATA_URL}?t=${Date.now()}`);
-        if (!response.ok) throw new Error("agenda.json inaccessible");
-        const json = await response.json();
-        const events = Array.isArray(json.events) ? json.events : [];
-        const allowed = new Set(association.calendars);
-        const now = Date.now();
-
-        const filtered = events
-            .filter(event => allowed.has(event.calendar))
-            .filter(event => event.start && new Date(event.start).getTime() >= now)
-            .sort((a, b) => new Date(a.start) - new Date(b.start));
-
-        if (loading) loading.style.display = "none";
-        if (!filtered.length) {
-            if (empty) empty.style.display = "block";
-            return;
-        }
-
-        filtered.forEach(event => list.appendChild(renderEvent(event, association)));
-    } catch (err) {
-        console.error(err);
-        if (loading) loading.style.display = "none";
-        if (error) error.style.display = "block";
-    }
-}
-
-document.addEventListener("DOMContentLoaded", loadAssociationEvents);
+async function loadAssociationEvents(){const loading=document.getElementById("loading"),error=document.getElementById("error");try{const r=await fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("agenda.json inaccessible ("+r.status+")");const j=await r.json(),now=Date.now(),allowed=new Set(Object.values(ASSOCIATIONS).flatMap(a=>a.calendars));allEvents=(Array.isArray(j.events)?j.events:[]).filter(e=>allowed.has(e.calendar)).filter(e=>e.start&&Number.isFinite(new Date(e.start).getTime())).filter(e=>new Date(e.start).getTime()>=now).sort((a,b)=>new Date(a.start)-new Date(b.start));loading.style.display="none";applyFilter("all");}catch(err){console.error(err);loading.style.display="none";error.style.display="block";error.textContent="Impossible de charger les événements. "+err.message;}}
+document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".agendaFilter").forEach(b=>b.addEventListener("click",()=>applyFilter(b.dataset.filter)));loadAssociationEvents();});

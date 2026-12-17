@@ -1,7 +1,7 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797549255957,
+    "generatedTime": 1797550327481,
     "data": [
         {
             "type": "file",
@@ -17,15 +17,15 @@
         },
         {
             "type": "file",
-            "name": "affiche-facebook-evenement.html",
-            "size": 3346,
-            "hash": "faf8c98caf25d102eaed53c3a804a98279a8c61efabad728494d5cc5d9d0e089"
-        },
-        {
-            "type": "file",
             "name": "affiche-facebook-evenement.css",
             "size": 98,
             "hash": "f133e294222f5739145b787eb4bc02a1222006518a1b0e75ae9f1d04be28f1bc"
+        },
+        {
+            "type": "file",
+            "name": "affiche-facebook-evenement.html",
+            "size": 3346,
+            "hash": "faf8c98caf25d102eaed53c3a804a98279a8c61efabad728494d5cc5d9d0e089"
         },
         {
             "type": "file",
@@ -127,7 +127,7 @@
             "type": "file",
             "name": "agenda.json",
             "size": 181005,
-            "hash": "3091640744022b8002c56900727da605fa367cf26491e0e4d0e0745913a0865f"
+            "hash": "dd6419c5527e636af95dc73665ab7bab5d475f0a4fd0c8d33d4a10c29771f8a7"
         },
         {
             "type": "file",
@@ -156,14 +156,14 @@
         {
             "type": "file",
             "name": "evenements-association.js",
-            "size": 6952,
-            "hash": "376bc7e5d894696fe77eb27eb08358e0a42a284398d9b331bd50724f62b4cc04"
+            "size": 5271,
+            "hash": "0658a6125350d981a649dc19c61a17c6ce874ea6dff1064fda26526198c18056"
         },
         {
             "type": "file",
             "name": "evenements-lel.html",
-            "size": 3456,
-            "hash": "7f1d7e5c64a0ebf09abbd5a5ccdd0da1ca90bce69fd92db10122fe72e7999578"
+            "size": 5488,
+            "hash": "25f281c1af984c3bc923bbd40ab2f5ce2bb22e669b2ef5ecacb081dec158abbf"
         },
         {
             "type": "file",
@@ -255,15 +255,15 @@
         },
         {
             "type": "file",
-            "name": "img/blanc.png",
-            "size": 15870,
-            "hash": "caa0555b29896a20dcd044423d459ddbeec2579548974ac43dcaad44a61c3b52"
-        },
-        {
-            "type": "file",
             "name": "img/bleu.png",
             "size": 49710,
             "hash": "30f466599b2b0875b302a0706f0a5309de7afe68ad21305bdb57f4070d61b024"
+        },
+        {
+            "type": "file",
+            "name": "img/blanc.png",
+            "size": 15870,
+            "hash": "caa0555b29896a20dcd044423d459ddbeec2579548974ac43dcaad44a61c3b52"
         },
         {
             "type": "folder",
@@ -294,24 +294,24 @@
             "hash": "37a52e4d659a3c0a145ff0b057b0ded20ab2d0e7b63d9d0588ac726a7d2474d7"
         },
         {
+            "type": "folder",
+            "name": "img/logo"
+        },
+        {
             "type": "file",
             "name": "img/logo-raffut.svg",
             "size": 627633,
             "hash": "7cf63f473edfb4131ad57fd4e2d2bf6c6d02bc90ca961933e54b1553efc21b7d"
         },
         {
-            "type": "folder",
-            "name": "img/logos"
-        },
-        {
-            "type": "folder",
-            "name": "img/logo"
-        },
-        {
             "type": "file",
             "name": "img/principal - couleurs.svg",
             "size": 33806,
             "hash": "986c57c5f2b6416964253c902ab1f1e635e55ae55f33fdd0b7bf4a503c421ce4"
+        },
+        {
+            "type": "folder",
+            "name": "img/logos"
         },
         {
             "type": "file",
@@ -357,15 +357,15 @@
         },
         {
             "type": "file",
-            "name": "img/evenements/image0.png",
-            "size": 2178064,
-            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
-        },
-        {
-            "type": "file",
             "name": "img/evenements/atelier-xtool---choisis-ton-objet-et-personnalise-le-avec-la-gravure-laser.png",
             "size": 2200346,
             "hash": "0a9405d166b0a8fc8ff982714bc9057ac28afc6518f408ef8ff893d9e22148a5"
+        },
+        {
+            "type": "file",
+            "name": "img/evenements/image0.png",
+            "size": 2178064,
+            "hash": "e1cdc4b6a9400bfb75f0870dcd54aa0f42bdb30e26baefc1bffc1cbae56887ff"
         },
         {
             "type": "file",
@@ -477,6 +477,12 @@
         },
         {
             "type": "file",
+            "name": "img/imageEvent/Scan N' Grave ton marque page.png",
+            "size": 2214757,
+            "hash": "ed927efe368a9fb2c40f696ebd9890f5d78b5e4b51cbda12f2020bfab6452743"
+        },
+        {
+            "type": "file",
             "name": "img/imageEvent/SplendorDuel.jpg",
             "size": 1000968,
             "hash": "34dfdbfee7cc4b58a778758df837d7ffbc6c4b0df087d3495cc3e4c5dba8b3c9"
@@ -486,12 +492,6 @@
             "name": "img/imageEvent/Symbiose.jpg",
             "size": 922706,
             "hash": "756636df0f13bec4d27f62f060df824629e06d1723b7c5d524a834f9e416f99b"
-        },
-        {
-            "type": "file",
-            "name": "img/imageEvent/Scan N' Grave ton marque page.png",
-            "size": 2214757,
-            "hash": "ed927efe368a9fb2c40f696ebd9890f5d78b5e4b51cbda12f2020bfab6452743"
         },
         {
             "type": "file",
@@ -567,21 +567,15 @@
         },
         {
             "type": "file",
-            "name": "img/jeux/CR_Trek_Himalaya-min.png",
-            "size": 720180,
-            "hash": "211983eec4ec50acab6cff5e8e59c38523f654ef7c3272205ad8abe3ed6784b5"
-        },
-        {
-            "type": "file",
             "name": "img/jeux/CR_Trek_Himalaya-min.webp",
             "size": 444956,
             "hash": "d7b109b2e8b3d68f0fc3e8f3e57d29a91f131345c8ac40d1278f514ab0caaa00"
         },
         {
             "type": "file",
-            "name": "img/jeux/CR_ile_des_mookies-min.png",
-            "size": 563155,
-            "hash": "b10812ddfc146c905272ddbe04565a9a3375c6adf873dbeea99920eee7c430e7"
+            "name": "img/jeux/CR_Trek_Himalaya-min.png",
+            "size": 720180,
+            "hash": "211983eec4ec50acab6cff5e8e59c38523f654ef7c3272205ad8abe3ed6784b5"
         },
         {
             "type": "file",
@@ -591,27 +585,9 @@
         },
         {
             "type": "file",
-            "name": "img/logos/images-1.jpg",
-            "size": 8392,
-            "hash": "7721fadc4a5f7b5c84967fcb160185a24847173849745ed39abbcebc1e78fac4"
-        },
-        {
-            "type": "file",
-            "name": "img/logos/livres-dans-la-boucle.jpg",
-            "size": 493440,
-            "hash": "d783dc8d15edd04f6bca57fb2a3693acf055bdde74b2c6aad4e046c49c2421a3"
-        },
-        {
-            "type": "file",
-            "name": "img/logos/mile-et-une-idee.jpg",
-            "size": 32655,
-            "hash": "75e6a8ba1bea7b68a0f389f8751f0fe03973e6e3da98879ea87a320045265b45"
-        },
-        {
-            "type": "file",
-            "name": "img/logos/studiochouette.png",
-            "size": 9325,
-            "hash": "097d7f671ad73a11df1c1f0e881cb1ff12f269a8f93b9f0a51ca61906a6b2fa4"
+            "name": "img/jeux/CR_ile_des_mookies-min.png",
+            "size": 563155,
+            "hash": "b10812ddfc146c905272ddbe04565a9a3375c6adf873dbeea99920eee7c430e7"
         },
         {
             "type": "file",
@@ -654,6 +630,30 @@
             "name": "img/logo/images.jpg",
             "size": 28236,
             "hash": "6af134b3730109b327255eb386a9be54af83a403393a5b87534a3de9a19abbea"
+        },
+        {
+            "type": "file",
+            "name": "img/logos/images-1.jpg",
+            "size": 8392,
+            "hash": "7721fadc4a5f7b5c84967fcb160185a24847173849745ed39abbcebc1e78fac4"
+        },
+        {
+            "type": "file",
+            "name": "img/logos/mile-et-une-idee.jpg",
+            "size": 32655,
+            "hash": "75e6a8ba1bea7b68a0f389f8751f0fe03973e6e3da98879ea87a320045265b45"
+        },
+        {
+            "type": "file",
+            "name": "img/logos/studiochouette.png",
+            "size": 9325,
+            "hash": "097d7f671ad73a11df1c1f0e881cb1ff12f269a8f93b9f0a51ca61906a6b2fa4"
+        },
+        {
+            "type": "file",
+            "name": "img/logos/livres-dans-la-boucle.jpg",
+            "size": 493440,
+            "hash": "d783dc8d15edd04f6bca57fb2a3693acf055bdde74b2c6aad4e046c49c2421a3"
         }
     ]
 }
