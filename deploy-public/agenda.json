@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:33:04.751Z",
+  "generated_at": "2026-12-17T23:03:03.336Z",
   "events": [
     {
       "uid": "7s0jqjfps86kkqg6ur69vv8kq7@google.com",
@@ -91,8 +91,8 @@
     {
       "uid": "3fhmih6ksem2r0dt8mtfnqqv61@google.com",
       "title": "Interlud ",
-      "start": "2027-01-29T13:00:00.000Z",
-      "end": "2027-01-29T22:00:00.000Z",
+      "start": "2027-01-30T13:00:00.000Z",
+      "end": "2027-01-30T22:00:00.000Z",
       "location": "Maison de Quartier Grette-Butte Besançon, 31 Bis Rue du Général Brulard, 25000 Besançon, France",
       "description": "{<br>  \"titre\": \"Interlud - Doubs You Play\",<br>  \"sous_titre\": \"\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg\" target=\"_blank\"><u>https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg</u></a>\",<br>  \"logo\": \"<a href=\"https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png\" target=\"_blank\"><u>https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png</u></a>\",<br>  \"logo_fond\": \"#ffffff\",<br>  \"fond\": \"\",<br>  \"tarif\": \"Soirée adhérents (solo 10€/an ; famille 25€/an)\",<br>  \"inscription\": \"sur Whatsapp\",<br>  \"lien_inscription\": \"\",<br>  \"statut\": \"\",<br>  \"lieu\": \"\",<br>  \"affichage_lieu\": \"3\"<br>}",
       "campaign": {
