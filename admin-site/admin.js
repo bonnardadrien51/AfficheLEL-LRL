@@ -443,7 +443,7 @@ document.getElementById('clearSelection').addEventListener('click', () => { sele
 async function renderEventPoster(event){
     const frame = document.createElement('iframe');
     frame.setAttribute('aria-hidden', 'true');
-    frame.style.cssText = 'position:fixed;left:-12000px;top:0;width:1100px;height:1100px;border:0;visibility:hidden;';
+    frame.style.cssText = 'position:fixed;left:-12000px;top:0;width:1100px;height:1100px;border:0;opacity:0;pointer-events:none;';
     const posterUrl = new URL('../agenda/affiche-carre-evenement.html', window.location.href);
     posterUrl.searchParams.set('id', event.uid);
     posterUrl.searchParams.set('_bulk', String(Date.now()));
@@ -457,7 +457,16 @@ async function renderEventPoster(event){
         });
         const doc = frame.contentDocument;
         if(!doc) throw new Error('Modèle d’affiche inaccessible');
-        await new Promise(resolve => setTimeout(resolve, 900));
+        await new Promise((resolve, reject) => {
+            const started = Date.now();
+            const check = () => {
+                if(frame.contentWindow.__POSTER_READY === true) return resolve();
+                if(frame.contentWindow.__POSTER_ERROR) return reject(new Error(frame.contentWindow.__POSTER_ERROR));
+                if(Date.now() - started > 30000) return reject(new Error('Le modèle n’a pas terminé le chargement des données (30 s).'));
+                setTimeout(check, 100);
+            };
+            check();
+        });
         if(doc.fonts && doc.fonts.ready) { try { await doc.fonts.ready; } catch(_) {} }
         const target = doc.getElementById('screen');
         if(!target) throw new Error('Zone de création de l’affiche introuvable');
