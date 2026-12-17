@@ -1,25 +1,25 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797548766821,
+    "generatedTime": 1797549260538,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "b8aa96bbf59dad1bfd8809061adfff54b8b09d48c3597690d6867b6fe4c5bace"
-        },
-        {
-            "type": "file",
-            "name": ".gitignore",
-            "size": 16,
-            "hash": "ae03c3b6e3835fb567b34821e7304b6e5ed9a1bb7f37f2124e3185e948d7686f"
+            "hash": "ff08ed830e08f3264c91656ccf71d37d6654217657b7ca2994efa90416a02185"
         },
         {
             "type": "file",
             "name": "absences.js",
             "size": 4814,
             "hash": "73080a29a2bab47d04cd3c1397416e75d620b366ea4ce613e8b8517617d4f8d7"
+        },
+        {
+            "type": "file",
+            "name": ".gitignore",
+            "size": 16,
+            "hash": "ae03c3b6e3835fb567b34821e7304b6e5ed9a1bb7f37f2124e3185e948d7686f"
         },
         {
             "type": "file",
@@ -30,8 +30,8 @@
         {
             "type": "file",
             "name": "admin.js",
-            "size": 22738,
-            "hash": "4dcad168680ef1053a226675197e747d604bda2bce419450ac888d221f44afab"
+            "size": 25593,
+            "hash": "c25ccbbec691f4ef23ccb027c23ae364a17d8637aabec268a27905c51eb72d3b"
         },
         {
             "type": "file",
@@ -61,12 +61,6 @@
         },
         {
             "type": "file",
-            "name": "evenements.php",
-            "size": 2072,
-            "hash": "7f841c791e0d6775fa27979ba7c8f22b5731e71ed9705fc78e3a11cc78b45415"
-        },
-        {
-            "type": "file",
             "name": "generateur.php",
             "size": 7246,
             "hash": "f49e739b833b2d4a21b49fa8643fc07a3827150736a0db021253c3ed7ab72dfb"
@@ -79,9 +73,15 @@
         },
         {
             "type": "file",
+            "name": "evenements.php",
+            "size": 2072,
+            "hash": "3081a115b6d5e4e1c6d3bd9c60ca6437e44424844888dbdb6a97f9909f0e5b2a"
+        },
+        {
+            "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "ec1383e33596dd6883f9841d3e63e42e1e6961e3f33aac8a942389a73c476d6f"
+            "hash": "3fe458d8a6a3addcacd81cdb059ab96c2b6982bc9c9e1bed48679c715721871a"
         },
         {
             "type": "file",
@@ -127,7 +127,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "63581de612ec83112d596559c1561b2b067c36d975858c4eddddae0e66be092e"
+            "hash": "baae7d240f7b29702de70db030ba9cd25f4a40418a3305c942276c1b50abe07b"
         },
         {
             "type": "file",
@@ -173,6 +173,12 @@
         },
         {
             "type": "file",
+            "name": "communication/evenements.php",
+            "size": 3533,
+            "hash": "5a6c7bc04added547847152ec135721ba893876a4d53a479c7975aaa3f7884eb"
+        },
+        {
+            "type": "file",
             "name": "communication/generiques.json",
             "size": 6108,
             "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
@@ -182,12 +188,6 @@
             "name": "communication/generiques.php",
             "size": 12365,
             "hash": "f979cd41edbde3a20173478578ae6a4242a40fc4379e5ec412dc4bc7cb633dba"
-        },
-        {
-            "type": "file",
-            "name": "communication/evenements.php",
-            "size": 3533,
-            "hash": "5a6c7bc04added547847152ec135721ba893876a4d53a479c7975aaa3f7884eb"
         },
         {
             "type": "file",
