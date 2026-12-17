@@ -440,23 +440,103 @@ function renderEvents(){
 
 document.getElementById('selectVisible').addEventListener('click', () => { visibleEvents.forEach(event => selectedEventIds.add(eventSelectionKey(event))); renderEvents(); });
 document.getElementById('clearSelection').addEventListener('click', () => { selectedEventIds.clear(); renderEvents(); });
+async function renderEventPoster(event){
+    const frame = document.createElement('iframe');
+    frame.setAttribute('aria-hidden', 'true');
+    frame.style.cssText = 'position:fixed;left:-12000px;top:0;width:1100px;height:1100px;border:0;visibility:hidden;';
+    const posterUrl = new URL('../agenda/affiche-carre-evenement.html', window.location.href);
+    posterUrl.searchParams.set('id', event.uid);
+    posterUrl.searchParams.set('_bulk', String(Date.now()));
+    frame.src = posterUrl.href;
+    document.body.appendChild(frame);
+    try {
+        await new Promise((resolve, reject) => {
+            const timeout = setTimeout(() => reject(new Error('Délai dépassé au chargement de l’affiche')), 25000);
+            frame.onload = () => { clearTimeout(timeout); resolve(); };
+            frame.onerror = () => { clearTimeout(timeout); reject(new Error('Impossible de charger le modèle d’affiche')); };
+        });
+        const doc = frame.contentDocument;
+        if(!doc) throw new Error('Modèle d’affiche inaccessible');
+        await new Promise(resolve => setTimeout(resolve, 900));
+        if(doc.fonts && doc.fonts.ready) { try { await doc.fonts.ready; } catch(_) {} }
+        const target = doc.getElementById('screen');
+        if(!target) throw new Error('Zone de création de l’affiche introuvable');
+        const images = Array.from(target.querySelectorAll('img')).filter(img => img.src);
+        await Promise.all(images.map(img => {
+            if(img.complete) return Promise.resolve();
+            return new Promise(resolve => {
+                img.addEventListener('load', resolve, {once:true});
+                img.addEventListener('error', resolve, {once:true});
+                setTimeout(resolve, 12000);
+            });
+        }));
+        if(typeof frame.contentWindow.html2canvas !== 'function') throw new Error('La bibliothèque de génération d’image ne s’est pas chargée');
+        target.style.transform = 'none';
+        target.style.transformOrigin = 'top left';
+        const canvas = await frame.contentWindow.html2canvas(target, {
+            width: target.offsetWidth || 1080,
+            height: target.offsetHeight || 1080,
+            windowWidth: 1100, windowHeight: 1100,
+            backgroundColor: '#0a1330', useCORS: true, allowTaint: false,
+            scale: 1, logging: false
+        });
+        const dataUrl = canvas.toDataURL('image/png');
+        if(dataUrl.length < 1000) throw new Error('L’affiche générée est vide');
+        return dataUrl;
+    } finally {
+        frame.remove();
+    }
+}
+
 document.getElementById('downloadZip').addEventListener('click', async () => {
     const selected = allEvents.filter(event => selectedEventIds.has(eventSelectionKey(event)));
     if(!selected.length) return;
     const button = document.getElementById('downloadZip');
     const message = document.getElementById('zipMessage');
-    button.disabled = true; button.textContent = 'Préparation du ZIP…';
-    message.textContent = 'Téléchargement des affiches en cours. Cela peut prendre quelques instants.'; message.className = '';
+    button.disabled = true;
+    button.textContent = 'Génération des affiches…';
+    const rendered = [];
+    const failed = [];
     try {
-        const response = await fetch('telecharger-affiches.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({events:selected.map(event => ({title:event.title || 'Evenement', start:event.start || '', image:(event.campaign && event.campaign.image) || ''}))})});
-        if(!response.ok) { let reason = 'Erreur lors de la création du ZIP (HTTP ' + response.status + ').'; try { const data = await response.json(); if(data.error) reason = data.error; } catch(_) {} throw new Error(reason); }
-        const blob = await response.blob(); const url = URL.createObjectURL(blob);
-        const link = document.createElement('a'); link.href = url; link.download = 'affiches-evenements.zip'; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
-        const skipped = Number(response.headers.get('X-Affiches-Skipped') || 0);
-        message.textContent = skipped ? 'ZIP téléchargé. ' + skipped + ' événement(s) sans affiche ou dont l’image n’a pas pu être récupérée.' : 'ZIP téléchargé avec succès ✓';
-        message.className = 'zipSuccess';
-    } catch(error) { console.error(error); message.textContent = error.message || 'Impossible de préparer le ZIP.'; message.className = 'zipError'; }
-    finally { button.textContent = '⬇ Télécharger les affiches (.ZIP)'; updateSelectionUI(); }
+        for(let i=0;i<selected.length;i++){
+            const event = selected[i];
+            message.textContent = 'Génération de l’affiche ' + (i+1) + '/' + selected.length + ' : ' + (event.title || 'Événement');
+            try {
+                const image = await renderEventPoster(event);
+                rendered.push({title:event.title || 'Evenement',start:event.start || '',image});
+            } catch(error) {
+                console.error('Affiche non générée pour', event.title, error);
+                failed.push((event.title || 'Événement') + ' : ' + error.message);
+            }
+        }
+        if(!rendered.length) throw new Error('Aucune affiche n’a pu être générée. ' + failed.slice(0,3).join(' ; '));
+        message.textContent = 'Création du ZIP avec ' + rendered.length + ' affiche(s)…';
+        const response = await fetch('telecharger-affiches.php', {
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({events:rendered, failed})
+        });
+        if(!response.ok) {
+            let reason = 'Erreur lors de la création du ZIP (HTTP ' + response.status + ').';
+            try { const data = await response.json(); if(data.error) reason = data.error; } catch(_) {}
+            throw new Error(reason);
+        }
+        const blob = await response.blob();
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url; link.download = 'affiches-evenements.zip';
+        document.body.appendChild(link); link.click(); link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        message.textContent = 'ZIP téléchargé : ' + rendered.length + ' affiche(s) générée(s)' + (failed.length ? ' ; ' + failed.length + ' échec(s), détaillés dans le ZIP.' : ' ✓');
+        message.className = failed.length ? 'zipError' : 'zipSuccess';
+    } catch(error) {
+        console.error(error);
+        message.textContent = error.message || 'Impossible de préparer le ZIP.';
+        message.className = 'zipError';
+    } finally {
+        button.textContent = '⬇ Télécharger les affiches (.ZIP)';
+        updateSelectionUI();
+    }
 });
 
 document.getElementById("searchInput").addEventListener("input", renderEvents);
