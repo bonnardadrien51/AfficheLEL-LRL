@@ -440,61 +440,128 @@ function renderEvents(){
 
 document.getElementById('selectVisible').addEventListener('click', () => { visibleEvents.forEach(event => selectedEventIds.add(eventSelectionKey(event))); renderEvents(); });
 document.getElementById('clearSelection').addEventListener('click', () => { selectedEventIds.clear(); renderEvents(); });
-async function renderEventPoster(event){
-    const frame = document.createElement('iframe');
-    frame.setAttribute('aria-hidden', 'true');
-    frame.style.cssText = 'position:fixed;left:-12000px;top:0;width:1100px;height:1100px;border:0;opacity:0;pointer-events:none;';
-    const posterUrl = new URL('../agenda/affiche-carre-evenement.html', window.location.href);
-    posterUrl.searchParams.set('id', event.uid);
-    posterUrl.searchParams.set('_bulk', String(Date.now()));
-    frame.src = posterUrl.href;
-    document.body.appendChild(frame);
-    try {
-        await new Promise((resolve, reject) => {
-            const timeout = setTimeout(() => reject(new Error('Délai dépassé au chargement de l’affiche')), 25000);
-            frame.onload = () => { clearTimeout(timeout); resolve(); };
-            frame.onerror = () => { clearTimeout(timeout); reject(new Error('Impossible de charger le modèle d’affiche')); };
-        });
-        const doc = frame.contentDocument;
-        if(!doc) throw new Error('Modèle d’affiche inaccessible');
-        await new Promise((resolve, reject) => {
-            const started = Date.now();
-            const check = () => {
-                if(frame.contentWindow.__POSTER_READY === true) return resolve();
-                if(frame.contentWindow.__POSTER_ERROR) return reject(new Error(frame.contentWindow.__POSTER_ERROR));
-                if(Date.now() - started > 30000) return reject(new Error('Le modèle n’a pas terminé le chargement des données (30 s).'));
-                setTimeout(check, 100);
-            };
-            check();
-        });
-        if(doc.fonts && doc.fonts.ready) { try { await doc.fonts.ready; } catch(_) {} }
-        const target = doc.getElementById('screen');
-        if(!target) throw new Error('Zone de création de l’affiche introuvable');
-        const images = Array.from(target.querySelectorAll('img')).filter(img => img.src);
-        await Promise.all(images.map(img => {
-            if(img.complete) return Promise.resolve();
-            return new Promise(resolve => {
-                img.addEventListener('load', resolve, {once:true});
-                img.addEventListener('error', resolve, {once:true});
-                setTimeout(resolve, 12000);
-            });
-        }));
-        if(typeof frame.contentWindow.html2canvas !== 'function') throw new Error('La bibliothèque de génération d’image ne s’est pas chargée');
-        target.style.transform = 'none';
-        target.style.transformOrigin = 'top left';
-        const canvas = await frame.contentWindow.html2canvas(target, {
-            width: target.offsetWidth || 1080,
-            height: target.offsetHeight || 1080,
-            windowWidth: 1100, windowHeight: 1100,
-            backgroundColor: '#0a1330', useCORS: true, allowTaint: false,
-            scale: 1, logging: false
-        });
-        const dataUrl = canvas.toDataURL('image/png');
-        if(dataUrl.length < 1000) throw new Error('L’affiche générée est vide');
-        return dataUrl;
-    } finally {
-        frame.remove();
+function posterImage(url){
+    return new Promise(resolve => {
+        if(!url || typeof url !== 'string') return resolve(null);
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = url;
+    });
+}
+function posterWrap(ctx, text, x, y, maxWidth, lineHeight, maxLines=3){
+    const words = String(text || '').trim().split(/\s+/).filter(Boolean);
+    let line = '', lines = [];
+    for(const word of words){
+        const test = line ? line + ' ' + word : word;
+        if(ctx.measureText(test).width > maxWidth && line){
+            lines.push(line); line = word;
+        }else line = test;
     }
+    if(line) lines.push(line);
+    if(lines.length > maxLines){
+        lines = lines.slice(0,maxLines);
+        let last = lines[maxLines-1];
+        while(last && ctx.measureText(last + '…').width > maxWidth) last = last.slice(0,-1);
+        lines[maxLines-1] = last.trim() + '…';
+    }
+    lines.forEach((value,i)=>ctx.fillText(value,x,y+i*lineHeight));
+    return y + lines.length*lineHeight;
+}
+function posterDrawImage(ctx,img,x,y,w,h,contain=false){
+    if(!img) return;
+    const ratio = img.width/img.height;
+    let sx=0,sy=0,sw=img.width,sh=img.height;
+    if(contain){
+        const scale=Math.min(w/img.width,h/img.height);
+        const dw=img.width*scale,dh=img.height*scale;
+        ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);
+    }else{
+        if(ratio>w/h){sw=img.height*w/h;sx=(img.width-sw)/2;}
+        else{sh=img.width*h/w;sy=(img.height-sh)/2;}
+        ctx.drawImage(img,sx,sy,sw,sh,x,y,w,h);
+    }
+}
+async function renderEventPoster(event){
+    const canvas=document.createElement('canvas');
+    canvas.width=1080; canvas.height=1080;
+    const ctx=canvas.getContext('2d');
+    if(!ctx) throw new Error('Canvas indisponible dans ce navigateur');
+    const campaign=event.campaign || {};
+    const [photo,logo,bg,association]=await Promise.all([
+        posterImage(campaign.image),posterImage(campaign.logo),posterImage(campaign.fond),
+        posterImage((event.icon || '').startsWith('LRL') ? '../agenda/img/logo-raffut.svg' : '../agenda/img/logo-etabli.svg')
+    ]);
+    ctx.fillStyle='#0a1330';ctx.fillRect(0,0,1080,1080);
+    if(bg){posterDrawImage(ctx,bg,0,0,1080,1080);ctx.fillStyle='rgba(6,12,32,.62)';ctx.fillRect(0,0,1080,1080);}
+    // Logos en haut
+    if(logo){
+        ctx.fillStyle=campaign.logo_fond || 'rgba(255,255,255,0.0)';
+        if(campaign.logo_fond){ctx.beginPath();ctx.roundRect(65,45,230,150,18);ctx.fill();}
+        posterDrawImage(ctx,logo,75,52,210,136,true);
+    }
+    if(association) posterDrawImage(ctx,association,750,35,260,165,true);
+    // Titre principal
+    ctx.textAlign='center';ctx.fillStyle='#ffffff';ctx.shadowColor='rgba(0,0,0,.25)';ctx.shadowBlur=5;
+    let title=String(campaign.titre || event.title || 'Événement').trim();
+    let titleSize=76;
+    ctx.font='800 '+titleSize+'px "Baloo 2", "Segoe UI", Arial, sans-serif';
+    while(ctx.measureText(title).width>940 && titleSize>42){titleSize-=2;ctx.font='800 '+titleSize+'px "Baloo 2", "Segoe UI", Arial, sans-serif';}
+    posterWrap(ctx,title,540,285,940,titleSize*1.08,2);
+    const subtitle=String(campaign.sous_titre || '').trim();
+    if(subtitle){
+        ctx.font='700 42px "Baloo 2", "Segoe UI", Arial, sans-serif';
+        posterWrap(ctx,subtitle,540,370,900,48,2);
+    }
+    ctx.shadowBlur=0;
+    // Visuel de l'événement
+    const photoY=430,photoX=65,photoSize=360;
+    ctx.fillStyle='#1c2b52';ctx.beginPath();ctx.roundRect(photoX,photoY,photoSize,photoSize,24);ctx.fill();
+    if(photo){
+        ctx.save();ctx.beginPath();ctx.roundRect(photoX,photoY,photoSize,photoSize,24);ctx.clip();
+        posterDrawImage(ctx,photo,photoX,photoY,photoSize,photoSize);ctx.restore();
+    }else{
+        ctx.fillStyle='#ffffff';ctx.textAlign='center';ctx.font='700 30px Arial';
+        ctx.fillText('Visuel non disponible',photoX+photoSize/2,photoY+190);
+    }
+    // Informations
+    const date=new Date(event.start);
+    const end=new Date(event.end);
+    const fmtDate=Number.isNaN(date.getTime())?'':date.toLocaleDateString('fr-FR',{day:'2-digit',month:'long',year:'numeric',timeZone:'Europe/Paris'});
+    const fmtHour=d=>Number.isNaN(d.getTime())?'':d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'}).replace(':','h').replace('h00','h');
+    const hours=[fmtHour(date),fmtHour(end)].filter(Boolean).join(' – ');
+    const location=String(campaign.lieu || event.location || '').trim();
+    const lines=[
+        ['DATE',fmtDate],
+        ['HORAIRES',hours],
+        ['LIEU',location],
+        ['TARIF',campaign.tarif],
+        ['INSCRIPTION',campaign.inscription],
+        ['EN LIGNE',campaign.lien_inscription]
+    ].filter(x=>String(x[1]||'').trim());
+    let y=455;
+    ctx.textAlign='left';
+    for(const [label,value] of lines){
+        if(y>990) break;
+        ctx.fillStyle='#8fd5d5';ctx.font='800 24px "Baloo 2",Arial,sans-serif';
+        ctx.fillText(label,475,y);
+        ctx.fillStyle='#ffffff';ctx.font='700 32px "Baloo 2",Arial,sans-serif';
+        y=posterWrap(ctx,String(value),475,y+39,535,38,2)+22;
+    }
+    const status=String(campaign.statut||'').trim();
+    if(status){
+        const colors={'annulé':'#c0392b','annule':'#c0392b','complet':'#e08e0b','reporté':'#6c5ce7','reporte':'#6c5ce7'};
+        ctx.fillStyle=colors[status.toLowerCase()]||'#c0392b';
+        ctx.fillRect(0,1010,1080,70);
+        ctx.fillStyle='#ffffff';ctx.textAlign='center';ctx.font='800 42px "Baloo 2",Arial,sans-serif';
+        ctx.fillText(status.toUpperCase(),540,1058);
+    }
+    // Bandeau inférieur de marque
+    ctx.fillStyle='rgba(143,213,213,.16)';ctx.fillRect(0,1068,1080,12);
+    const dataUrl=canvas.toDataURL('image/png');
+    if(dataUrl.length<5000) throw new Error('Le rendu de l’affiche est vide');
+    return dataUrl;
 }
 
 document.getElementById('downloadZip').addEventListener('click', async () => {
