@@ -1,4 +1,6 @@
 // Script principal des affiches événement
+window.__POSTER_READY = false;
+window.__POSTER_ERROR = null;
 
 const DATA_URL = "agenda.json";
 const OVERRIDES_URL = "status-overrides.json";
@@ -192,7 +194,25 @@ function renderEvent(event){
     }
 
     renderRegistrationQr(campaign);
-    requestAnimationFrame(fitContent);
+    if(new URLSearchParams(window.location.search).has('_bulk')) {
+        window.__BULK_POSTER_MODE = true;
+        Promise.all(Array.from(document.querySelectorAll('#screen img')).map(img => {
+            if(img.complete) return Promise.resolve();
+            return new Promise(resolve => {
+                img.addEventListener('load', resolve, {once:true});
+                img.addEventListener('error', resolve, {once:true});
+                setTimeout(resolve, 15000);
+            });
+        })).then(() => document.fonts && document.fonts.ready ? document.fonts.ready : undefined)
+          .then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+          .then(() => { window.__POSTER_READY = true; })
+          .catch(error => { window.__POSTER_ERROR = error.message || 'Erreur de préparation de l’affiche'; });
+    }
+    requestAnimationFrame(() => {
+        fitContent();
+        if(window.__BULK_POSTER_MODE) return;
+        window.__POSTER_READY = true;
+    });
 }
 
 function fitContent(){
@@ -210,6 +230,7 @@ function fitContent(){
 
 function renderEmpty(){
     currentEvent = null;
+    if(new URLSearchParams(window.location.search).has('_bulk')) window.__POSTER_ERROR = 'Événement introuvable dans agenda.json ou aucune donnée à afficher.';
     document.body.classList.add("empty");
     const button = document.getElementById("registrationButton");
     if(button){
