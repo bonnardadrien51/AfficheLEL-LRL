@@ -1119,6 +1119,7 @@ async function main() {
       periods: vacationPeriods
     };
     fs.writeFileSync("admin-site/vacances.json", JSON.stringify(vacancesData, null, 2), "utf8");
+    fs.writeFileSync("public/vacances.json", JSON.stringify(vacancesData, null, 2), "utf8");
 
     console.log("✓ Rapport ludothèque généré : " + allGames.length + " jeux");
     console.log("✓ Périodes de vacances détectées : " + vacationPeriods.length);
