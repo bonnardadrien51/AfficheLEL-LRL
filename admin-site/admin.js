@@ -674,7 +674,7 @@ async function generateMultiDatePoster(){
     const fontSize=dates.length>8?29:dates.length>6?34:40;
     dates.forEach((item,index)=>{
         const y=startY+index*rowHeight;
-        if(y>1190)return;
+        
         ctx.fillStyle=index%2===0?'#17254a':'#202d50';
         ctx.beginPath();ctx.roundRect(100,y-42,880,rowHeight-10,18);ctx.fill();
         ctx.fillStyle='#facb55';ctx.textAlign='center';
@@ -695,7 +695,7 @@ async function generateMultiDatePoster(){
         ctx.fillStyle='#ffffff';ctx.font='700 28px "Baloo 2",Arial,sans-serif';
         wrapPosterText(ctx,location,540,canvas.height-90,900,34,'700 28px "Baloo 2",Arial,sans-serif',2);
     }
-    ctx.fillStyle='#facb55';ctx.fillRect(0,1328,1080,22);
+    ctx.fillStyle='#facb55';ctx.fillRect(0,canvas.height-22,1080,22);
     const dataUrl=canvas.toDataURL('image/png');
     const panel=document.getElementById('multiPosterPanel');
     const preview=document.getElementById('multiPosterPreview');
