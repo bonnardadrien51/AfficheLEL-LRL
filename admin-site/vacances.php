@@ -22,7 +22,7 @@ require __DIR__ . '/auth/guard.php';
 
 <div id="banner">
 
-    <span id="bannerText"></span>
+    <span id="bannerText">OUVERT SUR RÉSERVATION — Contactez-nous avant votre venue ou pré-réservez vos jeux !</span>
 
 </div>
 
