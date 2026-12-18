@@ -263,6 +263,11 @@ function updateSelectionUI(){
     const button = document.getElementById('downloadZip');
     if(label) label.textContent = count + ' événement' + (count > 1 ? 's' : '') + ' sélectionné' + (count > 1 ? 's' : '');
     if(button) button.disabled = count === 0;
+    const multiButton = document.getElementById('generateMultiPoster');
+    if(multiButton){
+        multiButton.disabled = count < 2;
+        multiButton.textContent = count < 2 ? '🖼️ Créer une affiche multi-dates (2 événements minimum)' : '🖼️ Créer une affiche multi-dates';
+    }
 }
 
 function createEventCard(event, overrides){
@@ -614,6 +619,95 @@ document.getElementById('downloadZip').addEventListener('click', async () => {
         updateSelectionUI();
     }
 });
+
+
+function formatPosterDate(value){
+    const date = new Date(value);
+    if(Number.isNaN(date.getTime())) return '';
+    const day = date.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'});
+    const hour = date.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'}).replace(':','h').replace('h00','h');
+    return day.charAt(0).toUpperCase()+day.slice(1) + (hour ? ' · ' + hour : '');
+}
+function wrapPosterText(ctx,text,x,y,maxWidth,lineHeight,font,maxLines=3){
+    ctx.font=font;
+    const words=String(text||'').trim().split(/\\s+/).filter(Boolean);
+    let lines=[],line='';
+    for(const word of words){
+        const test=line?line+' '+word:word;
+        if(ctx.measureText(test).width>maxWidth && line){lines.push(line);line=word;}else line=test;
+    }
+    if(line) lines.push(line);
+    if(lines.length>maxLines) lines=lines.slice(0,maxLines);
+    lines.forEach((value,i)=>ctx.fillText(value,x,y+i*lineHeight));
+    return y+lines.length*lineHeight;
+}
+async function generateMultiDatePoster(){
+    const selected=allEvents.filter(event=>selectedEventIds.has(eventSelectionKey(event)));
+    if(selected.length<2){alert('Sélectionne au moins deux dates.');return;}
+    const titles=[...new Set(selected.map(event=>String(event.title||'').trim()).filter(Boolean))];
+    if(titles.length!==1){alert('Pour créer une affiche multi-dates, tous les événements sélectionnés doivent avoir exactement le même titre.\\n\\nTitres sélectionnés : '+titles.join(' / '));return;}
+    selected.sort((a,b)=>new Date(a.start)-new Date(b.start));
+    const title=String(selected[0].campaign?.titre||selected[0].title||'Événements').trim();
+    const locations=[...new Set(selected.map(event=>String(event.campaign?.lieu||event.location||'').trim()).filter(Boolean))];
+    const location=locations.length===1?locations[0]:'';
+    const canvas=document.createElement('canvas');
+    canvas.width=1080;canvas.height=1350;
+    const ctx=canvas.getContext('2d');
+    if(!ctx){alert('Canvas indisponible dans ce navigateur.');return;}
+    ctx.fillStyle='#0a1330';ctx.fillRect(0,0,1080,1350);
+    ctx.fillStyle='#facb55';ctx.fillRect(0,0,1080,22);
+    const logo=await posterImage('../agenda/img/logo-raffut.svg');
+    if(logo) posterDrawImage(ctx,logo,365,48,350,170,true);
+    ctx.textAlign='center';ctx.fillStyle='#facb55';
+    ctx.font='800 34px "Baloo 2",Arial,sans-serif';
+    ctx.fillText('LE RAFFUT LUDIQUE',540,255);
+    ctx.fillStyle='#ffffff';
+    let titleSize=76;
+    ctx.font='800 '+titleSize+'px "Baloo 2",Arial,sans-serif';
+    while(ctx.measureText(title).width>940&&titleSize>42){titleSize-=2;ctx.font='800 '+titleSize+'px "Baloo 2",Arial,sans-serif';}
+    const titleEnd=wrapPosterText(ctx,title,540,355,940,titleSize*1.12,'800 '+titleSize+'px "Baloo 2",Arial,sans-serif',2);
+    ctx.fillStyle='#facb55';ctx.fillRect(120,titleEnd+20,840,5);
+    const dates=selected.map(event=>({event,label:formatPosterDate(event.start),end:event.end}));
+    const startY=titleEnd+95;
+    const available=location?850:940;
+    const rowHeight=Math.min(112,Math.floor(available/dates.length));
+    const fontSize=dates.length>8?29:dates.length>6?34:40;
+    dates.forEach((item,index)=>{
+        const y=startY+index*rowHeight;
+        if(y>1190)return;
+        ctx.fillStyle=index%2===0?'#17254a':'#202d50';
+        ctx.beginPath();ctx.roundRect(100,y-42,880,rowHeight-10,18);ctx.fill();
+        ctx.fillStyle='#facb55';ctx.textAlign='center';
+        ctx.font='800 '+fontSize+'px "Baloo 2",Arial,sans-serif';
+        const label=item.label;
+        ctx.fillText(label.length>43?label.slice(0,40)+'…':label,540,y+Math.min(18,rowHeight/3));
+        if(item.end){
+            const s=new Date(item.event.start),e=new Date(item.end);
+            const hs=s.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'});
+            const he=e.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'});
+            if(hs!==he){
+                ctx.fillStyle='#ffffff';ctx.font='600 23px "Baloo 2",Arial,sans-serif';
+                ctx.fillText('Fin : '+he.replace(':','h'),540,y+Math.min(48,rowHeight/2+20));
+            }
+        }
+    });
+    if(location){
+        ctx.fillStyle='#ffffff';ctx.font='700 28px "Baloo 2",Arial,sans-serif';
+        wrapPosterText(ctx,location,540,1260,900,34,'700 28px "Baloo 2",Arial,sans-serif',2);
+    }
+    ctx.fillStyle='#facb55';ctx.fillRect(0,1328,1080,22);
+    const dataUrl=canvas.toDataURL('image/png');
+    const panel=document.getElementById('multiPosterPanel');
+    const preview=document.getElementById('multiPosterPreview');
+    const download=document.getElementById('downloadMultiPoster');
+    preview.src=dataUrl;
+    download.href=dataUrl;
+    download.download='affiche-'+titles[0].normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()+'.png';
+    panel.hidden=false;
+    panel.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.getElementById('generateMultiPoster').addEventListener('click',generateMultiDatePoster);
+document.getElementById('closeMultiPoster').addEventListener('click',()=>{document.getElementById('multiPosterPanel').hidden=true;});
 
 document.getElementById("searchInput").addEventListener("input", renderEvents);
 document.getElementById("labelFilter").addEventListener("change", renderEvents);
