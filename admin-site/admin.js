@@ -651,7 +651,7 @@ async function generateMultiDatePoster(){
     const locations=[...new Set(selected.map(event=>String(event.campaign?.lieu||event.location||'').trim()).filter(Boolean))];
     const location=locations.length===1?locations[0]:'';
     const canvas=document.createElement('canvas');
-    canvas.width=1080;canvas.height=1350;
+    canvas.width=1080;canvas.height=Math.max(1350,620+selected.length*115+(location?130:0));
     const ctx=canvas.getContext('2d');
     if(!ctx){alert('Canvas indisponible dans ce navigateur.');return;}
     ctx.fillStyle='#0a1330';ctx.fillRect(0,0,1080,1350);
@@ -670,7 +670,7 @@ async function generateMultiDatePoster(){
     const dates=selected.map(event=>({event,label:formatPosterDate(event.start),end:event.end}));
     const startY=titleEnd+95;
     const available=location?850:940;
-    const rowHeight=Math.min(112,Math.floor(available/dates.length));
+    const rowHeight=112;
     const fontSize=dates.length>8?29:dates.length>6?34:40;
     dates.forEach((item,index)=>{
         const y=startY+index*rowHeight;
@@ -693,7 +693,7 @@ async function generateMultiDatePoster(){
     });
     if(location){
         ctx.fillStyle='#ffffff';ctx.font='700 28px "Baloo 2",Arial,sans-serif';
-        wrapPosterText(ctx,location,540,1260,900,34,'700 28px "Baloo 2",Arial,sans-serif',2);
+        wrapPosterText(ctx,location,540,canvas.height-90,900,34,'700 28px "Baloo 2",Arial,sans-serif',2);
     }
     ctx.fillStyle='#facb55';ctx.fillRect(0,1328,1080,22);
     const dataUrl=canvas.toDataURL('image/png');
