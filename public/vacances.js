@@ -55,7 +55,8 @@ async function checkVacances(){
         periods = json.periods || [];
     } catch(err){
         console.error("Erreur de chargement de vacances.json :", err);
-        document.body.classList.remove("active");
+        document.body.classList.remove("holiday");
+        document.getElementById("bannerText").textContent = "OUVERT SUR RÉSERVATION — Contactez-nous avant votre venue ou pré-réservez vos jeux !";
         return;
     }
 
@@ -73,7 +74,7 @@ async function checkVacances(){
         document.getElementById("bannerText").textContent =
             `🌴 En vacances jusqu'au ${formatFrenchDate(lastDay)}`;
 
-        document.body.classList.add("active");
+        document.body.classList.add("holiday");
 
         return;
 
@@ -108,7 +109,8 @@ async function checkVacances(){
 
     }
 
-    document.body.classList.remove("active");
+    document.body.classList.remove("holiday");
+    document.getElementById("bannerText").textContent = "OUVERT SUR RÉSERVATION — Contactez-nous avant votre venue ou pré-réservez vos jeux !";
 
 }
 
