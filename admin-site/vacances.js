@@ -101,7 +101,7 @@ async function checkVacances(){
                 `📅 Bientôt les vacances ! ${upcoming.titre} dans ${daysUntil} jour${daysUntil > 1 ? "s" : ""} ` +
                 `(du ${formatFrenchDate(upcoming.start)} au ${formatFrenchDate(lastDay)})`;
 
-            document.body.classList.add("active");
+            document.body.classList.add("holiday");
 
             return;
 
