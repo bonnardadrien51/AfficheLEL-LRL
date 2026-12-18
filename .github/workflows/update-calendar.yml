@@ -16,7 +16,7 @@ on:
       - "admin-site/admin.js"
       - "admin-site/admin.css"
       - "admin-site/telecharger-affiches.php"
-      - "scripts/prepare-public.sh"
+      - "scripts/prepare-public.sh"\n      - "public/vacances.php"\n      - "public/vacances.css"\n      - "public/vacances.js"
       - "package.json"
       - "package-lock.json"
       - ".github/workflows/update-calendar.yml"
