@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797591958763,
+    "generatedTime": 1797618421228,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "9865001582e85f2de765b6c88b57f74351a1dabe4f6127b4bd81d27a8a7dd262"
+            "hash": "bc89fa67ef8912aee5ed2544a3e85ed29556c5dfa2e0f7a44e5719af5e3204eb"
         },
         {
             "type": "file",
@@ -24,14 +24,14 @@
         {
             "type": "file",
             "name": "admin.css",
-            "size": 5785,
-            "hash": "1489012388fed1980081af2380f021783403a9d9a866f845b4eff15a4ae38e45"
+            "size": 6926,
+            "hash": "a376d7c400cd0806554ec154277217d79e9ec855abb844b59fea07639aa9492e"
         },
         {
             "type": "file",
             "name": "admin.js",
-            "size": 25593,
-            "hash": "c25ccbbec691f4ef23ccb027c23ae364a17d8637aabec268a27905c51eb72d3b"
+            "size": 31214,
+            "hash": "94de9f2fa64902f5b269e21edc25e5ea8b66244e7b916631b6922acc0f3d16ac"
         },
         {
             "type": "file",
@@ -56,8 +56,8 @@
         {
             "type": "file",
             "name": "evenements.php",
-            "size": 2072,
-            "hash": "3081a115b6d5e4e1c6d3bd9c60ca6437e44424844888dbdb6a97f9909f0e5b2a"
+            "size": 2652,
+            "hash": "6188e73de185cd293e99fd945ef4f1ef9356955e9068f5271ad759360209c1ad"
         },
         {
             "type": "file",
@@ -81,19 +81,19 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "7153e296dcc125a5927562b94ed23e6d5cf9818278fdd2da87e464aff791a5b6"
-        },
-        {
-            "type": "file",
-            "name": "media-picker.js",
-            "size": 16347,
-            "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
+            "hash": "c64a54645718a0570a48d201014dd9e09110e03ad9e7753e6e0b12b24c16af8c"
         },
         {
             "type": "file",
             "name": "media-picker.css",
             "size": 4899,
             "hash": "9468de6b45a47edc5d6dd81a2181793d0fba972ee13bc6a52b6e027f854ff81c"
+        },
+        {
+            "type": "file",
+            "name": "media-picker.js",
+            "size": 16347,
+            "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
         },
         {
             "type": "file",
@@ -127,7 +127,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "a7b9d24985a5d5514510649e0d3dc96ffbe761b748a2eaff179ddf0a816e9908"
+            "hash": "96a6b6f5bb5cb224c74ac7aa30dd5086b03114434dd31db040a1bf0446e8e66e"
         },
         {
             "type": "file",
