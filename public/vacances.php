@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="vacances.css">
 </head>
 <body>
-<div id="banner"><span id="bannerText"></span></div>
+<div id="banner"><span id="bannerText">OUVERT SUR RÉSERVATION — Contactez-nous avant votre venue ou pré-réservez vos jeux !</span></div>
 <script src="vacances.js"></script>
 </body>
 </html>
