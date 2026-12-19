@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797618421228,
+    "generatedTime": 1797676327654,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "bc89fa67ef8912aee5ed2544a3e85ed29556c5dfa2e0f7a44e5719af5e3204eb"
+            "hash": "fceed612d18076e9a8978cf049a8d0a563d1d2e2d097835b4a4b4dd58b7e6975"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "c64a54645718a0570a48d201014dd9e09110e03ad9e7753e6e0b12b24c16af8c"
+            "hash": "7e35f37e282924c653f12b801afc0de2f452e0023a5ab204e5a9548edff20df6"
         },
         {
             "type": "file",
@@ -114,26 +114,26 @@
         {
             "type": "file",
             "name": "vacances.css",
-            "size": 639,
-            "hash": "97760f973a55170f33bd3320d2fc9685a4da3ca831698f33e712faa067c0307b"
+            "size": 617,
+            "hash": "596c1a10e3c197c6e1ae43095212f5ff0583a7904719f93bd260950112497a19"
         },
         {
             "type": "file",
             "name": "vacances.js",
-            "size": 3828,
-            "hash": "03ad2faa1cf418f85a97f0a4c254ea78d5adfb51ac26f17a1908f4d214a1b1c4"
+            "size": 4134,
+            "hash": "a92cc3470fc8f232cf99e1de500222390d2cdd50b70efcc19ce217a32fee14eb"
         },
         {
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "96a6b6f5bb5cb224c74ac7aa30dd5086b03114434dd31db040a1bf0446e8e66e"
+            "hash": "820eec5f408aeb08475fc34709a35586c833e94b5eeed34a5e4a54b10b183d2a"
         },
         {
             "type": "file",
             "name": "vacances.php",
-            "size": 677,
-            "hash": "33f4fb75802f81f992690b747dcb9231cc8a8cb911d6868700559b9ea728ecac"
+            "size": 766,
+            "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
         },
         {
             "type": "file",
