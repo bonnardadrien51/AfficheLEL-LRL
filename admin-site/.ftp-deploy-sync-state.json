@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797857169344,
+    "generatedTime": 1797942569618,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "14a9f6e78c81f1d5a42ed74641134c8c5c037836c7431cbd6fa78b9ea415d17d"
+            "hash": "2bb8089bd2e14b18bd997299e919187ff08dfb83e996d99369fc770b30019599"
         },
         {
             "type": "file",
@@ -81,7 +81,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "710dcbf569f643f8446f0d79635d40a8aab1dd015c81575a6d692d069d84a965"
+            "hash": "cc350f99f4b20fc770fca3ab9ee2eb8bdd84987a9d28343c7a68f152616bbaaa"
         },
         {
             "type": "file",
@@ -127,19 +127,19 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "1c5801ff730bf7157286ec2f88b20a6fdcdbeeba38517422fa47f607926a6435"
-        },
-        {
-            "type": "file",
-            "name": "vacances.php",
-            "size": 766,
-            "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
+            "hash": "6c5c07c90c8e48fac2e073ec1beb6ab31b57a5ae5e85e7a97ae25c06f943b263"
         },
         {
             "type": "file",
             "name": "verif-visuels.js",
             "size": 9669,
             "hash": "c39ad88d1497f05c07dbed77282aece492d2196ea1a18dd68c9bee401a8916a8"
+        },
+        {
+            "type": "file",
+            "name": "vacances.php",
+            "size": 766,
+            "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
         },
         {
             "type": "file",
@@ -155,15 +155,15 @@
         },
         {
             "type": "file",
-            "name": "auth/guard.php",
-            "size": 181,
-            "hash": "d1d262eabfab114b56c3f4280b0e12c71270dbc84ae9f3a204efc499a7d125a7"
-        },
-        {
-            "type": "file",
             "name": "auth/logout.php",
             "size": 288,
             "hash": "14bff48ad0969d5b4467504a82b64e73445315ba702b8daf77f9e510f4ff34d4"
+        },
+        {
+            "type": "file",
+            "name": "auth/guard.php",
+            "size": 181,
+            "hash": "d1d262eabfab114b56c3f4280b0e12c71270dbc84ae9f3a204efc499a7d125a7"
         },
         {
             "type": "file",
