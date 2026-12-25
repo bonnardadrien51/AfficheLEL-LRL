@@ -76,6 +76,11 @@ h2{font-size:22px;margin:30px 0 12px}
 <a class="card" href="communication/generiques.php"><div class="icon">📣</div><h3>Communications génériques</h3><p>Posts Facebook et Instagram avec suivi des publications.</p></a>
 </div>
 
+<h2>Adhérents</h2>
+<div class="grid">
+<a class="card" href="philibert.php"><div class="icon">🏷️</div><h3>Remise Philibert</h3><p>Gérer les inscriptions, ajouter des adhérents et importer la liste CSV.</p></a>
+</div>
+
 <h2>Outils</h2>
 <div class="grid">
 <a class="card" href="https://leraffutludique.wixsite.com/besancon/_functions/importjeux" target="_blank" rel="noopener"><div class="icon">🎲</div><h3>Mettre à jour les jeux sur Wix</h3><p>Lancer l’import des jeux du Raffut Ludique sur le site Wix.</p></a>
