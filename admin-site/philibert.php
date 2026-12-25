@@ -76,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $selected=array_values(array_filter($members,fn($m)=>isset($ids[(string)($m['id'] ?? '')])));
             if (!$selected) $error='Sélectionne au moins une personne pour exporter.';
             else {
-                header('Content-Type: text/csv; charset=utf-8'); header('Content-Disposition: attachment; filename="philibert-adherents.csv"');
+                header('Content-Type: text/csv; charset=utf-8'); header('Content-Disposition: attachment; filename="LeRaffutLudique_' . date('Y') . '.csv"');
                 $out=fopen('php://output','w'); fwrite($out,"\xEF\xBB\xBF");
                 foreach($selected as $m) fputcsv($out,[$m['last_name']??'',$m['first_name']??'',$m['email']??''],';');
                 fclose($out); exit;
