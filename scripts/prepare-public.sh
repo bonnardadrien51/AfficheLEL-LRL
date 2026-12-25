@@ -4,7 +4,7 @@ set -euo pipefail
 rm -rf deploy-public
 mkdir -p deploy-public
 
-cp public/index.html public/agenda.json public/vacances.php public/vacances.css public/vacances.js public/vacances.json deploy-public/
+cp public/index.html public/agenda.json public/vacances.php public/vacances.css public/vacances.js public/vacances.json public/philibert.php deploy-public/
 cp evenement.html evenement-style.css evenement-script.js deploy-public/
 cp prochain-jour.html jour.html jour.css prochain-jour.js jour.js pagination.js deploy-public/
 cp ce-mois.html prochain-mois.html mois.css mois.js deploy-public/
