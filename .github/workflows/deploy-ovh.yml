@@ -61,11 +61,9 @@ jobs:
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
-
       - name: Préparer les fichiers publics
         shell: bash
         run: bash scripts/prepare-public.sh
-
       - name: Déployer l'agenda public vers /agenda sur OVH
         if: ${{ env.OVH_FTP_SERVER != '' && env.OVH_FTP_USERNAME != '' && env.OVH_FTP_PASSWORD != '' }}
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
@@ -78,7 +76,6 @@ jobs:
           local-dir: ./deploy-public/
           server-dir: /www/agenda/
           log-level: standard
-
   deploy-admin:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
     runs-on: ubuntu-latest
@@ -103,3 +100,4 @@ jobs:
           log-level: standard
           exclude: |
             **/auth/users.json
+            **/data/members.json
