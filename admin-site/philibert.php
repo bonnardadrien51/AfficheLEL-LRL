@@ -99,8 +99,24 @@ foreach($members as $m) if(($m['id']??'')===$editId){$editing=$m;break;}
 <div class="field"><label for="first_name">Prénom</label><input id="first_name" name="first_name" required value="<?=h($editing['first_name']??'')?>"></div><div class="field"><label for="last_name">Nom</label><input id="last_name" name="last_name" required value="<?=h($editing['last_name']??'')?>"></div><div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required value="<?=h($editing['email']??'')?>"></div></div><div class="actions"><button class="btn primary" type="submit"><?= $editing?'Enregistrer les modifications':'Ajouter à la liste' ?></button><?php if($editing): ?><a class="btn" href="philibert.php">Annuler</a><?php endif; ?></div></form></section>
 <section class="panel"><h2>Importer un fichier CSV</h2><p class="muted">Format : Nom;Prénom;Adresse e-mail — une personne par ligne. Les doublons sont ignorés.</p><form method="post" enctype="multipart/form-data" class="actions"><input type="hidden" name="csrf" value="<?=h($csrf)?>"><input type="hidden" name="action" value="import"><input type="file" name="csv" accept=".csv,text/csv" required><button class="btn" type="submit">Importer le CSV</button></form></section>
 <section class="panel"><h2>Liste des personnes (<?=count($members)?>)</h2><?php if(!$members): ?><p class="muted">Aucune personne inscrite pour le moment.</p><?php else: ?>
-<div class="tableWrap"><table><thead><tr><th>Nom</th><th>Prénom</th><th>Adresse e-mail</th><th>Origine</th><th>Actions</th></tr></thead><tbody>
-<?php foreach($members as $m): ?><tr><td><?=h($m['last_name']??'')?></td><td><?=h($m['first_name']??'')?></td><td><?=h($m['email']??'')?></td><td class="source"><?=h(['public'=>'Formulaire public','admin'=>'Ajout admin','import'=>'Import CSV'][$m['source']??'']??'Ancienne inscription')?></td><td><div class="rowActions"><a href="?edit=<?=rawurlencode((string)$m['id'])?>">Modifier</a><form method="post" onsubmit="return confirm('Supprimer cette inscription ?')"><input type="hidden" name="csrf" value="<?=h($csrf)?>"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="<?=h($m['id']??'')?>"><button class="btn danger" type="submit">Supprimer</button></form></div></td></tr><?php endforeach; ?>
-</tbody></table></div><?php endif; ?></section>
+<form id="exportForm" method="post"><input type="hidden" name="csrf" value="<?=h($csrf)?>"><input type="hidden" name="action" value="export"></form>
+<div class="actions" style="margin:0 0 12px"><button class="btn primary" type="submit" form="exportForm">Télécharger la liste au format Philibert (CSV)</button><button class="btn" type="button" id="selectAll">Tout sélectionner</button><button class="btn" type="button" id="unselectAll">Tout désélectionner</button></div>
+<p class="muted">Coche les personnes à inclure. Le fichier reprend le format du CSV modèle : Nom;Prénom;Email.</p>
+<div class="tableWrap"><table><thead><tr><th class="selectCol"><input type="checkbox" id="masterCheck" aria-label="Tout sélectionner"></th><th>Nom</th><th>Prénom</th><th>Adresse e-mail</th><th>Origine</th><th>Actions</th></tr></thead><tbody>
+<?php foreach($members as $m): ?><tr><td><input type="checkbox" class="memberCheck" name="selected[]" value="<?=h($m['id']??'')?>" form="exportForm" aria-label="Sélectionner <?=h(($m['first_name']??'').' '.($m['last_name']??''))?>"></td><td><?=h($m['last_name']??'')?></td><td><?=h($m['first_name']??'')?></td><td><?=h($m['email']??'')?></td><td class="source"><?=h(['public'=>'Formulaire public','admin'=>'Ajout admin','import'=>'Import CSV'][$m['source']??'']??'Ancienne inscription')?></td><td><div class="rowActions"><a href="?edit=<?=rawurlencode((string)$m['id'])?>">Modifier</a><form method="post" onsubmit="return confirm('Supprimer cette inscription ?')"><input type="hidden" name="csrf" value="<?=h($csrf)?>"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="<?=h($m['id']??'')?>"><button class="btn danger" type="submit">Supprimer</button></form></div></td></tr><?php endforeach; ?>
+</tbody></table></div>
+<script>
+(function(){
+ const checks = Array.from(document.querySelectorAll('.memberCheck'));
+ const master = document.getElementById('masterCheck');
+ function updateMaster(){ if(master) master.checked = checks.length > 0 && checks.every(c => c.checked); }
+ function setAll(value){ checks.forEach(c => c.checked = value); updateMaster(); }
+ if(master) master.addEventListener('change', () => setAll(master.checked));
+ document.getElementById('selectAll')?.addEventListener('click', () => setAll(true));
+ document.getElementById('unselectAll')?.addEventListener('click', () => setAll(false));
+ checks.forEach(c => c.addEventListener('change', updateMaster));
+})();
+</script>
+<?php endif; ?></section>
 <p class="muted">Les coordonnées sont stockées sur l’hébergement, hors dépôt GitHub. La génération du formulaire officiel Philibert attend la réception de son modèle.</p>
 </main></body></html>
