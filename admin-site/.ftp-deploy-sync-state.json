@@ -1,19 +1,19 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1798199987948,
+    "generatedTime": 1798284661455,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7113,
-            "hash": "f66553b84a2d35d71a46f99b00d6212baee686e18e26d8524af9d3468bae0ff6"
+            "hash": "95d2f7384a799dfbf6bc0a264cdc5ef92deec660eb49f5620e510d54c19bbb6f"
         },
         {
             "type": "file",
             "name": ".gitignore",
-            "size": 16,
-            "hash": "ae03c3b6e3835fb567b34821e7304b6e5ed9a1bb7f37f2124e3185e948d7686f"
+            "size": 34,
+            "hash": "20d5c159078b92673436d9e597342dd0999cdd699e35b8eaf446a6eb128ba2a7"
         },
         {
             "type": "file",
@@ -50,8 +50,12 @@
         {
             "type": "file",
             "name": "dashboard.php",
-            "size": 13504,
-            "hash": "fd6ebdc716d7e2dcaf846a1ffdf971311d538dd14711f30d12cdf288836c0387"
+            "size": 13729,
+            "hash": "5858d64d093c0f76d1c34530845662e6aa4531c315dd0054ecb2f0395c08b0aa"
+        },
+        {
+            "type": "folder",
+            "name": "data"
         },
         {
             "type": "file",
@@ -81,7 +85,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "893eca9b731ed2ca73921a5f4b036f509147a80405a22bd0cabf4ca5cdd369d1"
+            "hash": "4a03e7742ebfa649c7ccc51c46a33627df7c609fb481150cea303a25387d8a14"
         },
         {
             "type": "file",
@@ -94,6 +98,18 @@
             "name": "media-picker.js",
             "size": 16347,
             "hash": "260c80a5b240a48d106c2f2466b53d126255919444607f3ad948ba316636e972"
+        },
+        {
+            "type": "file",
+            "name": "philibert-public.php",
+            "size": 2201,
+            "hash": "1ed81d35f8042e20648fad50f67136d5cc7d9166bc40e20e979fcd550eb04aed"
+        },
+        {
+            "type": "file",
+            "name": "philibert.php",
+            "size": 12625,
+            "hash": "2b6b72c0e7c43be577e20c4c05a13544e1a0faeea553fc51415f78c12dce4030"
         },
         {
             "type": "file",
@@ -127,7 +143,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "e2029daf96cd04e34bc3cd68bd61d3af33d58964f754fa20b3fcc5b6ea5f0c3b"
+            "hash": "d5bcda307206c958f19bfa8254fd55d7bfda15031629fad6f9d117ac6f4ec013"
         },
         {
             "type": "file",
@@ -179,6 +195,12 @@
         },
         {
             "type": "file",
+            "name": "communication/generiques.json",
+            "size": 6108,
+            "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
+        },
+        {
+            "type": "file",
             "name": "communication/generiques.php",
             "size": 12365,
             "hash": "f979cd41edbde3a20173478578ae6a4242a40fc4379e5ec412dc4bc7cb633dba"
@@ -191,15 +213,15 @@
         },
         {
             "type": "file",
-            "name": "communication/generiques.json",
-            "size": 6108,
-            "hash": "f8409c103f636df6cd89bf5087199e0f6816f515410b8e9a092e6933fa014cc0"
-        },
-        {
-            "type": "file",
             "name": "communication/mails.php",
             "size": 23022,
             "hash": "d8922a1b4a807a3462085f412cda5c52418b01fe06b9dd4f69a748446c32bbd8"
+        },
+        {
+            "type": "file",
+            "name": "data/.htaccess",
+            "size": 19,
+            "hash": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934"
         },
         {
             "type": "file",
