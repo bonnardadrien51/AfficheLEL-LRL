@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1798284661455,
+    "generatedTime": 1798371561661,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
-            "size": 7113,
-            "hash": "95d2f7384a799dfbf6bc0a264cdc5ef92deec660eb49f5620e510d54c19bbb6f"
+            "size": 7795,
+            "hash": "7238bb23db782f3d85ffd84c447a38c7187f51deb512389e236ee855aba53e04"
         },
         {
             "type": "file",
@@ -85,7 +85,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "4a03e7742ebfa649c7ccc51c46a33627df7c609fb481150cea303a25387d8a14"
+            "hash": "df29926f5827f0995601f78958bc55ef7b0da512af075b94f5228326a355c758"
         },
         {
             "type": "file",
@@ -143,7 +143,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "d5bcda307206c958f19bfa8254fd55d7bfda15031629fad6f9d117ac6f4ec013"
+            "hash": "6fb2184ade924dce63fbd6a6a085c0ef7458c1191e932e0b9411096ba09bc525"
         },
         {
             "type": "file",
@@ -183,12 +183,6 @@
         },
         {
             "type": "file",
-            "name": "communication/communication.json",
-            "size": 4627,
-            "hash": "7565abcc0f23e23b5c99d0442129f9c4cfd45e6543f03f3ed9c82abb22f34f1e"
-        },
-        {
-            "type": "file",
             "name": "communication/evenements.php",
             "size": 3533,
             "hash": "5a6c7bc04added547847152ec135721ba893876a4d53a479c7975aaa3f7884eb"
@@ -216,6 +210,12 @@
             "name": "communication/mails.php",
             "size": 23022,
             "hash": "d8922a1b4a807a3462085f412cda5c52418b01fe06b9dd4f69a748446c32bbd8"
+        },
+        {
+            "type": "file",
+            "name": "communication/communication.json",
+            "size": 4627,
+            "hash": "7565abcc0f23e23b5c99d0442129f9c4cfd45e6543f03f3ed9c82abb22f34f1e"
         },
         {
             "type": "file",
