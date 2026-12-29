@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1798466371523,
+    "generatedTime": 1798550626170,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7795,
-            "hash": "af7d027d4bd9f8ee257266b8f5a81df909437217e1b32e65fe90fe817139b015"
+            "hash": "969b0c54c91213e0ee82663517e0a9691075374153b0970ae246db0d42cd9c0f"
         },
         {
             "type": "file",
@@ -34,14 +34,14 @@
             "hash": "94de9f2fa64902f5b269e21edc25e5ea8b66244e7b916631b6922acc0f3d16ac"
         },
         {
-            "type": "folder",
-            "name": "auth"
-        },
-        {
             "type": "file",
             "name": "agenda-adherents.json",
             "size": 1951,
             "hash": "253417093aebf6063c04f029cf5235332eb24701380f4f29de176485c72eb3a7"
+        },
+        {
+            "type": "folder",
+            "name": "auth"
         },
         {
             "type": "folder",
@@ -85,7 +85,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "e558e8de356165e7f82641b0b3fcd7e8824bd4d7627a123faacd382ba91158f7"
+            "hash": "3dbc1624715c13ea26c0dafea48dfc970c30d122e06b33a8a60be077da40a1fc"
         },
         {
             "type": "file",
@@ -143,19 +143,19 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "917f3b9044385b4fddc7ee027a930f6ed2ad70741a78dc1fd1570432e399bb17"
-        },
-        {
-            "type": "file",
-            "name": "vacances.php",
-            "size": 766,
-            "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
+            "hash": "cff2c85a2878390f1c20d0527dd05e6cd0fa2c343b4efde563cf95e133a8d461"
         },
         {
             "type": "file",
             "name": "verif-visuels.js",
             "size": 9669,
             "hash": "c39ad88d1497f05c07dbed77282aece492d2196ea1a18dd68c9bee401a8916a8"
+        },
+        {
+            "type": "file",
+            "name": "vacances.php",
+            "size": 766,
+            "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
         },
         {
             "type": "file",
