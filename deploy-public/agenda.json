@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:23:39.362Z",
+  "generated_at": "2026-12-30T12:38:56.945Z",
   "events": [
-    {
-      "uid": "7s0jqjfps86kkqg6ur69vv8kq7@google.com",
-      "title": "Les soirées jeux - Avanne",
-      "start": "2026-12-29T17:30:00.000Z",
-      "end": "2026-12-29T21:00:00.000Z",
-      "location": "3 Bis rue de l'eglise 25720 Avanne",
-      "description": "{<br>  \"titre\": \"Soirée jeux à Avanne\",<br>  \"sous_titre\": \"\",<br>  \"image\": \"<a href=\"https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg\">https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg</a>\",<br>  \"logo\": \"<a href=\"https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png\">https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png</a>\",<br>  \"logo_fond\": \"#ffffff\",<br>  \"fond\": \"\",<br>  \"tarif\": \"Soirée adhérents (solo 10€/an ; famille 25€/an)\",<br>  \"inscription\": \"\",<br>  \"lien_inscription\": \"\",<br>  \"statut\": \"\",<br>  \"lieu\": \"Maison Saint-Vincent - Proche studio photo d'Avanne\",<br>  \"affichage_lieu\": \"3\"<br>}",
-      "campaign": {
-        "titre": "Soirée jeux à Avanne",
-        "sous_titre": "",
-        "image": "https://bonnardadrien51.github.io/AfficheLEL-LRL/img/imageEvent/Symbiose.jpg",
-        "logo": "https://static.wixstatic.com/media/2dd0a2_ec64a8347d1c42248671cb41bc7c072d~mv2.png",
-        "logo_fond": "#ffffff",
-        "fond": "",
-        "tarif": "Soirée adhérents (solo 10€/an ; famille 25€/an)",
-        "inscription": "",
-        "lien_inscription": "",
-        "statut": "",
-        "lieu": "Maison Saint-Vincent - Proche studio photo d'Avanne",
-        "affichage_lieu": "3"
-      },
-      "calendar": "Soirée adhérents",
-      "icon": "LRLadherent.svg",
-      "color": "#F6D67A"
-    },
     {
       "uid": "0lb1qim58eam6df2tlslomcbs9@google.com",
       "title": "Les soirées jeux - Avanne",
