@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1798634341658,
+    "generatedTime": 1798721778658,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7795,
-            "hash": "222770aea3f7b4a0942b7568e172fce2b9955b666c8241b7d02ee580be364713"
+            "hash": "665230addcf3d8d2b6d6842078976d41c054222c42ef70963d1a14678553b3a0"
         },
         {
             "type": "file",
@@ -85,7 +85,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "4000c028922bfb51fb683849a64a540d6cabdaa11f30915ecda45137aa950569"
+            "hash": "d777eb9c1061a87862e8a4e6929e8ca1e42d1312a3ebd4250a41c1124f2a2cf1"
         },
         {
             "type": "file",
@@ -113,15 +113,15 @@
         },
         {
             "type": "file",
-            "name": "telecharger-affiches.php",
-            "size": 3388,
-            "hash": "998ae175830ee2243171f5566b633638be8aebefb13a9acd7e46ae206713a93c"
-        },
-        {
-            "type": "file",
             "name": "status-overrides.json",
             "size": 3,
             "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        },
+        {
+            "type": "file",
+            "name": "telecharger-affiches.php",
+            "size": 3388,
+            "hash": "998ae175830ee2243171f5566b633638be8aebefb13a9acd7e46ae206713a93c"
         },
         {
             "type": "folder",
@@ -135,21 +135,21 @@
         },
         {
             "type": "file",
+            "name": "vacances.js",
+            "size": 4134,
+            "hash": "a92cc3470fc8f232cf99e1de500222390d2cdd50b70efcc19ce217a32fee14eb"
+        },
+        {
+            "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "5008bc7f80003ef0302724b036f5d07774123cd5acd43665668a79dc7886358a"
+            "hash": "ef74736a78a90d9715561f5bf244efd544256ea34ae534a4aecce534cd24ee66"
         },
         {
             "type": "file",
             "name": "vacances.php",
             "size": 766,
             "hash": "5a2c8bef92af97ddd9eefa61d73c577b238a2b05d679ba3fe4bfc588b54f8ecd"
-        },
-        {
-            "type": "file",
-            "name": "vacances.js",
-            "size": 4134,
-            "hash": "a92cc3470fc8f232cf99e1de500222390d2cdd50b70efcc19ce217a32fee14eb"
         },
         {
             "type": "file",
@@ -201,15 +201,15 @@
         },
         {
             "type": "file",
-            "name": "communication/mails.json",
-            "size": 18625,
-            "hash": "eb5e3daabb5cf1632d13224be37987f19de4d608ca39f1d239ca486ba5917617"
-        },
-        {
-            "type": "file",
             "name": "communication/generiques.php",
             "size": 12365,
             "hash": "f979cd41edbde3a20173478578ae6a4242a40fc4379e5ec412dc4bc7cb633dba"
+        },
+        {
+            "type": "file",
+            "name": "communication/mails.json",
+            "size": 18625,
+            "hash": "eb5e3daabb5cf1632d13224be37987f19de4d608ca39f1d239ca486ba5917617"
         },
         {
             "type": "file",
