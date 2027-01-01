@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1798721778658,
+    "generatedTime": 1798810114390,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 7795,
-            "hash": "665230addcf3d8d2b6d6842078976d41c054222c42ef70963d1a14678553b3a0"
+            "hash": "3cc98ca60f7a9ff3dcc50a0000ca94b25abac0b286f42aba4766ac9e555bd211"
         },
         {
             "type": "file",
@@ -85,7 +85,7 @@
             "type": "file",
             "name": "jeux-suivi.json",
             "size": 52927,
-            "hash": "d777eb9c1061a87862e8a4e6929e8ca1e42d1312a3ebd4250a41c1124f2a2cf1"
+            "hash": "65e032db4c74e88567a25e038067e5e7fc5c1b77a43858b6fc6bd2469f743288"
         },
         {
             "type": "file",
@@ -104,12 +104,6 @@
             "name": "philibert-public.php",
             "size": 2201,
             "hash": "1ed81d35f8042e20648fad50f67136d5cc7d9166bc40e20e979fcd550eb04aed"
-        },
-        {
-            "type": "file",
-            "name": "philibert.php",
-            "size": 12625,
-            "hash": "2b6b72c0e7c43be577e20c4c05a13544e1a0faeea553fc51415f78c12dce4030"
         },
         {
             "type": "file",
@@ -135,6 +129,12 @@
         },
         {
             "type": "file",
+            "name": "philibert.php",
+            "size": 12625,
+            "hash": "2b6b72c0e7c43be577e20c4c05a13544e1a0faeea553fc51415f78c12dce4030"
+        },
+        {
+            "type": "file",
             "name": "vacances.js",
             "size": 4134,
             "hash": "a92cc3470fc8f232cf99e1de500222390d2cdd50b70efcc19ce217a32fee14eb"
@@ -143,7 +143,7 @@
             "type": "file",
             "name": "vacances.json",
             "size": 309,
-            "hash": "ef74736a78a90d9715561f5bf244efd544256ea34ae534a4aecce534cd24ee66"
+            "hash": "03683547e728aee68850d8834e2c31b69dcedd6835e0e90f6b0f545af08a48b8"
         },
         {
             "type": "file",
