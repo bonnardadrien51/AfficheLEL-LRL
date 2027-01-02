@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:28:29.271Z",
+  "generated_at": "2027-01-02T11:59:59.263Z",
   "events": [
     {
       "uid": "0lb1qim58eam6df2tlslomcbs9@google.com",
@@ -376,11 +376,6 @@
     }
   ],
   "vacances": [
-    {
-      "titre": "Vacances",
-      "start": "2026-12-19T00:00:00.000Z",
-      "end": "2027-01-02T00:00:00.000Z"
-    },
     {
       "titre": "Vacances ",
       "start": "2027-01-15T00:00:00.000Z",
